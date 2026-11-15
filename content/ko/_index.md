@@ -15,11 +15,11 @@ sections:
         그래서, Brain PT Studio에서는 <strong>한 세션에 한 분만 훈련합니다.</strong><br>
         그날의 상태를 평가하고, 매 세션마다 개별화된 인지훈련을 제공합니다.
       cta:
-        label: 상담 예약 문의
+        label: 무료 10분 전화 상담
         url: /ko/contact/
       cta_alt:
-        label: 자주 묻는 질문
-        url: /ko/faq/
+        label: 검사 바로 예약하기
+        url: https://booking.naver.com/
     design:
       background:
         color: '#2A3D35'
@@ -72,9 +72,9 @@ sections:
         | 프로그램 | 구성 | 비용 |
         |---------|------|:----:|
         | Initial Brain & Cognitive Assessment | QEEG · CAT · 핵심 설문 · 면담 · 통합 해석 · 결과상담 · Brain PT 계획 | 350,000원 |
-        | Advanced Brain & Cognitive Profiling | Initial + 지능검사(WISC/WAIS) · 실행기능검사 · 필요한 정서척도 · 통합 프로파일링 | 650,000원 |
+        | Advanced Brain & Cognitive Profiling | Initial + 지능검사(WISC/WAIS) · 실행기능검사 · 필요한 정서척도 · 통합 프로파일링 | 550,000원 |
 
-        Private Brain PT는 회당 20만 원대입니다. 평가 후 권장 빈도와 비용을 함께 안내합니다.
+        Private Brain PT는 1회 230,000원이며, 10·20·40회 패키지를 선택할 수 있습니다. 평가 후 권장 빈도와 비용을 함께 안내합니다.
 
         → [평가 상세 안내 보기](/ko/assessment/fullbattery/)
     design:

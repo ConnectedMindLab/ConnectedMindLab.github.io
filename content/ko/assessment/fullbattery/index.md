@@ -50,7 +50,7 @@ Brain PT를 시작하기 위한 기본 평가입니다. 현재 뇌·주의·자�
 
 ---
 
-### Advanced Brain & Cognitive Profiling — 650,000원
+### Advanced Brain & Cognitive Profiling — 550,000원
 
 Initial Assessment에 지능검사(WISC/WAIS)와 실행기능 평가가 추가됩니다.
 
