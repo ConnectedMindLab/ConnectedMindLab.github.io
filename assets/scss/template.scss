@@ -21,14 +21,15 @@
 }
 
 // ── 컬러 토큰: 한국어(포레스트 그린+크림) / 영문(네이비+스틸블루) ────────────
+// lang^= 사용: Hugo 버전에 따라 "ko" 또는 "ko-KR" 출력이 다름
 
-html[lang="ko-KR"] {
+html[lang^="ko"] {
   --color-primary: #3D6B52;
   --color-primary-dark: #2A3D35;
   --color-accent:  #E2CF9E;
 }
 
-html[lang="en"] {
+html[lang^="en"] {
   --color-primary: #3A6080;
   --color-primary-dark: #1D2B3A;
   --color-accent:  #9BB4C8;
@@ -36,142 +37,148 @@ html[lang="en"] {
 
 // ── 네비게이션 ───────────────────────────────────────────────────────────────
 
-html[lang="ko-KR"] .navbar {
+html[lang^="ko"] .navbar {
   background-color: #2A3D35 !important;
   border-bottom: 1px solid rgba(226, 207, 158, 0.12);
 }
-html[lang="ko-KR"] .navbar .nav-link,
-html[lang="ko-KR"] .navbar-brand {
+html[lang^="ko"] .navbar .nav-link,
+html[lang^="ko"] .navbar-brand {
   color: #D4C28A !important;
 }
-html[lang="ko-KR"] .navbar .nav-link:hover,
-html[lang="ko-KR"] .navbar .nav-link.active {
+html[lang^="ko"] .navbar .nav-link:hover,
+html[lang^="ko"] .navbar .nav-link.active {
   color: #fff !important;
 }
-html[lang="ko-KR"] .navbar-toggler-icon {
+html[lang^="ko"] .navbar-toggler-icon {
   filter: invert(1);
 }
+html[lang^="ko"] .navbar-nav .nav-link {
+  white-space: nowrap;
+  font-size: 0.78rem;
+  padding-left: 0.35rem !important;
+  padding-right: 0.35rem !important;
+}
 
-html[lang="en"] .navbar {
+html[lang^="en"] .navbar {
   background-color: #1D2B3A !important;
   border-bottom: 1px solid rgba(155, 180, 200, 0.12);
 }
-html[lang="en"] .navbar .nav-link,
-html[lang="en"] .navbar-brand {
+html[lang^="en"] .navbar .nav-link,
+html[lang^="en"] .navbar-brand {
   color: #8AAFC6 !important;
 }
-html[lang="en"] .navbar .nav-link:hover,
-html[lang="en"] .navbar .nav-link.active {
+html[lang^="en"] .navbar .nav-link:hover,
+html[lang^="en"] .navbar .nav-link.active {
   color: #fff !important;
 }
-html[lang="en"] .navbar-toggler-icon {
+html[lang^="en"] .navbar-toggler-icon {
   filter: invert(1);
 }
 
 // ── 페이지 배경: 한국어 = 크림 워밍, 영문 = 기본 ────────────────────────────
 
-html[lang="ko-KR"] body {
+html[lang^="ko"] body {
   background-color: #F8F5EF;
 }
 
 // ── 버튼 ─────────────────────────────────────────────────────────────────────
 
-html[lang="ko-KR"] .btn-primary,
-html[lang="ko-KR"] a.btn-primary {
+html[lang^="ko"] .btn-primary,
+html[lang^="ko"] a.btn-primary {
   background-color: #2A3D35 !important;
   border-color: #2A3D35 !important;
   color: #E2CF9E !important;
 }
-html[lang="ko-KR"] .btn-primary:hover,
-html[lang="ko-KR"] a.btn-primary:hover {
+html[lang^="ko"] .btn-primary:hover,
+html[lang^="ko"] a.btn-primary:hover {
   background-color: #3D6B52 !important;
   border-color: #3D6B52 !important;
 }
-html[lang="ko-KR"] .btn-outline-primary {
+html[lang^="ko"] .btn-outline-primary {
   border-color: #2A3D35 !important;
   color: #2A3D35 !important;
 }
-html[lang="ko-KR"] .btn-outline-primary:hover {
+html[lang^="ko"] .btn-outline-primary:hover {
   background-color: #2A3D35 !important;
   color: #E2CF9E !important;
 }
 
-html[lang="en"] .btn-primary,
-html[lang="en"] a.btn-primary {
+html[lang^="en"] .btn-primary,
+html[lang^="en"] a.btn-primary {
   background-color: #1D2B3A !important;
   border-color: #1D2B3A !important;
   color: #9BB4C8 !important;
 }
-html[lang="en"] .btn-primary:hover,
-html[lang="en"] a.btn-primary:hover {
+html[lang^="en"] .btn-primary:hover,
+html[lang^="en"] a.btn-primary:hover {
   background-color: #2A3F58 !important;
   border-color: #2A3F58 !important;
 }
-html[lang="en"] .btn-outline-primary {
+html[lang^="en"] .btn-outline-primary {
   border-color: #1D2B3A !important;
   color: #1D2B3A !important;
 }
-html[lang="en"] .btn-outline-primary:hover {
+html[lang^="en"] .btn-outline-primary:hover {
   background-color: #1D2B3A !important;
   color: #9BB4C8 !important;
 }
 
 // ── 섹션 헤딩·링크 색상 ──────────────────────────────────────────────────────
 
-html[lang="ko-KR"] .section-heading h1,
-html[lang="ko-KR"] .section-heading h2,
-html[lang="ko-KR"] .article-title,
-html[lang="ko-KR"] h1.page-title {
+html[lang^="ko"] .section-heading h1,
+html[lang^="ko"] .section-heading h2,
+html[lang^="ko"] .article-title,
+html[lang^="ko"] h1.page-title {
   color: #2A3D35;
 }
-html[lang="ko-KR"] a {
+html[lang^="ko"] a {
   color: #3D6B52;
 }
-html[lang="ko-KR"] a:hover {
+html[lang^="ko"] a:hover {
   color: #2A3D35;
 }
 
-html[lang="en"] .section-heading h1,
-html[lang="en"] .section-heading h2,
-html[lang="en"] .article-title,
-html[lang="en"] h1.page-title {
+html[lang^="en"] .section-heading h1,
+html[lang^="en"] .section-heading h2,
+html[lang^="en"] .article-title,
+html[lang^="en"] h1.page-title {
   color: #1D2B3A;
 }
-html[lang="en"] a {
+html[lang^="en"] a {
   color: #3A6080;
 }
-html[lang="en"] a:hover {
+html[lang^="en"] a:hover {
   color: #1D2B3A;
 }
 
 // ── 카드 배경 (한국어: 크림 워밍) ────────────────────────────────────────────
 
-html[lang="ko-KR"] .card {
+html[lang^="ko"] .card {
   background-color: #FDFAF4 !important;
   border-color: rgba(42, 61, 53, 0.1) !important;
 }
 
 // ── 푸터 ─────────────────────────────────────────────────────────────────────
 
-html[lang="ko-KR"] footer.site-footer {
+html[lang^="ko"] footer.site-footer {
   background-color: #2A3D35 !important;
   color: rgba(226, 207, 158, 0.65);
 }
-html[lang="ko-KR"] footer.site-footer a {
+html[lang^="ko"] footer.site-footer a {
   color: #C8B88A !important;
 }
-html[lang="ko-KR"] footer.site-footer a:hover {
+html[lang^="ko"] footer.site-footer a:hover {
   color: #E2CF9E !important;
 }
 
-html[lang="en"] footer.site-footer {
+html[lang^="en"] footer.site-footer {
   background-color: #1D2B3A !important;
   color: rgba(155, 180, 200, 0.65);
 }
-html[lang="en"] footer.site-footer a {
+html[lang^="en"] footer.site-footer a {
   color: #7A9EB8 !important;
 }
-html[lang="en"] footer.site-footer a:hover {
+html[lang^="en"] footer.site-footer a:hover {
   color: #9BB4C8 !important;
 }
 
