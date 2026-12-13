@@ -51,6 +51,12 @@ html[lang="ko-KR"] .navbar .nav-link.active {
 html[lang="ko-KR"] .navbar-toggler-icon {
   filter: invert(1);
 }
+html[lang="ko-KR"] .navbar-nav .nav-link {
+  white-space: nowrap;
+  font-size: 0.78rem;
+  padding-left: 0.35rem !important;
+  padding-right: 0.35rem !important;
+}
 
 html[lang="en"] .navbar {
   background-color: #1D2B3A !important;
