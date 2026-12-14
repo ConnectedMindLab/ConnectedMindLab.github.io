@@ -15,17 +15,19 @@ permissions:
 jobs:
   build-and-deploy:
     runs-on: ubuntu-latest
+    permissions:
+      contents: write
     steps:
       - name: Checkout
         uses: actions/checkout@v4
         with:
-          submodules: recursive
+          submodules: false
           fetch-depth: 0
 
       - name: Setup Go
-        uses: actions/setup-go@v5
-        with:
-          go-version: '1.22'
+        run: |
+          curl -sL "https://go.dev/dl/go1.22.5.linux-amd64.tar.gz" | sudo tar -C /usr/local -xz
+          echo "/usr/local/go/bin" >> "$GITHUB_PATH"
 
       - name: Fetch Naver Blog RSS
         run: |
@@ -68,17 +70,20 @@ jobs:
       - name: Restore landing page
         run: cp static/index.html public/index.html
 
-      - name: Deploy to gh-pages
-        env:
-          GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+      - name: Diagnostics
+        if: always()
         run: |
-          git config user.name "github-actions[bot]"
-          git config user.email "github-actions[bot]@users.noreply.github.com"
-          git remote set-url origin "https://x-access-token:${GITHUB_TOKEN}@github.com/${{ github.repository }}.git"
-          git checkout --orphan gh-pages-deploy
-          git rm -rf --quiet .
-          cp -r public/. .
-          rm -rf public
-          git add -A
-          git commit -m "Deploy $(date -u)"
-          git push -f origin HEAD:gh-pages
+          {
+            echo "## Build Diagnostics"
+            echo "- go: $(go version 2>&1 | head -1)"
+            echo "- hugo: $(hugo version 2>&1 | head -1)"
+            echo "- public/ files: $(ls public/ 2>/dev/null | wc -l)"
+            echo "- git remote: $(git remote -v | head -2)"
+          } >> "$GITHUB_STEP_SUMMARY"
+
+      - name: Deploy to gh-pages
+        uses: JamesIves/github-pages-deploy-action@v4
+        with:
+          folder: public
+          branch: gh-pages
+          token: ${{ secrets.GITHUB_TOKEN }}
