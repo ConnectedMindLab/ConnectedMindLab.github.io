@@ -78,7 +78,10 @@ jobs:
           echo "::notice title=Diagnostics::go=$GO_VER | hugo=$HUGO_VER | public=$PUB_COUNT files | HEAD=$GIT_HEAD"
 
       - name: Deploy to gh-pages
+        env:
+          GH_TOKEN: ${{ secrets.GITHUB_TOKEN }}
         run: |
+          gh auth setup-git
           git config user.name "github-actions[bot]"
           git config user.email "github-actions[bot]@users.noreply.github.com"
           git checkout --orphan gh-pages-deploy
@@ -87,4 +90,7 @@ jobs:
           rm -rf public
           git add -A
           git commit -m "Deploy $(date -u)"
-          git push -f origin HEAD:gh-pages
+          PUSH_OUT=$(git push -f origin HEAD:gh-pages 2>&1) || {
+            echo "::error title=Push-failed::${PUSH_OUT}"
+            exit 1
+          }
