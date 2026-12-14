@@ -19,15 +19,22 @@ jobs:
       contents: write
     steps:
       - name: Checkout
-        uses: actions/checkout@v4
-        with:
-          submodules: false
-          fetch-depth: 0
+        env:
+          GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+        run: |
+          git clone --depth=1 "https://x-access-token:${GITHUB_TOKEN}@github.com/${{ github.repository }}.git" .
 
       - name: Setup Go
         run: |
           curl -sL "https://go.dev/dl/go1.22.5.linux-amd64.tar.gz" | sudo tar -C /usr/local -xz
           echo "/usr/local/go/bin" >> "$GITHUB_PATH"
+
+      - name: Setup Hugo
+        run: |
+          HUGO_VERSION="0.135.0"
+          wget -q "https://github.com/gohugoio/hugo/releases/download/v${HUGO_VERSION}/hugo_extended_${HUGO_VERSION}_linux-amd64.tar.gz"
+          tar xzf "hugo_extended_${HUGO_VERSION}_linux-amd64.tar.gz"
+          sudo mv hugo /usr/local/bin/
 
       - name: Fetch Naver Blog RSS
         run: |
@@ -57,13 +64,6 @@ jobs:
           print(f'Saved {len(items)} items')
           EOF
 
-      - name: Setup Hugo
-        run: |
-          HUGO_VERSION="0.135.0"
-          wget -q "https://github.com/gohugoio/hugo/releases/download/v${HUGO_VERSION}/hugo_extended_${HUGO_VERSION}_linux-amd64.tar.gz"
-          tar xzf "hugo_extended_${HUGO_VERSION}_linux-amd64.tar.gz"
-          sudo mv hugo /usr/local/bin/
-
       - name: Build
         run: hugo --minify
 
@@ -78,12 +78,16 @@ jobs:
             echo "- go: $(go version 2>&1 | head -1)"
             echo "- hugo: $(hugo version 2>&1 | head -1)"
             echo "- public/ files: $(ls public/ 2>/dev/null | wc -l)"
-            echo "- git remote: $(git remote -v | head -2)"
           } >> "$GITHUB_STEP_SUMMARY"
 
       - name: Deploy to gh-pages
-        uses: JamesIves/github-pages-deploy-action@v4
-        with:
-          folder: public
-          branch: gh-pages
-          token: ${{ secrets.GITHUB_TOKEN }}
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "github-actions[bot]@users.noreply.github.com"
+          git checkout --orphan gh-pages-deploy
+          git rm -rf --quiet .
+          cp -r public/. .
+          rm -rf public
+          git add -A
+          git commit -m "Deploy $(date -u)"
+          git push -f origin HEAD:gh-pages
