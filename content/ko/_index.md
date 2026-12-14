@@ -15,7 +15,7 @@ sections:
         그래서, Brain PT Studio에서는 <strong>한 세션에 한 분만 훈련합니다.</strong><br>
         그날의 상태를 평가하고, 매 세션마다 개별화된 인지훈련을 제공합니다.
       cta:
-        label: 무료 10분 전화 상담
+        label: 상담 신청하기
         url: /ko/contact/
       cta_alt:
         label: 검사 바로 예약하기
