@@ -69,11 +69,16 @@ jobs:
         run: cp static/index.html public/index.html
 
       - name: Deploy to gh-pages
+        env:
+          GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
         run: |
           git config user.name "github-actions[bot]"
           git config user.email "github-actions[bot]@users.noreply.github.com"
-          cd public
-          git init
+          git remote set-url origin "https://x-access-token:${GITHUB_TOKEN}@github.com/${{ github.repository }}.git"
+          git checkout --orphan gh-pages-deploy
+          git rm -rf --quiet .
+          cp -r public/. .
+          rm -rf public
           git add -A
-          git commit -m "Deploy site"
-          git push -f https://x-access-token:${{ secrets.GITHUB_TOKEN }}@github.com/${{ github.repository }}.git HEAD:gh-pages
+          git commit -m "Deploy $(date -u)"
+          git push -f origin HEAD:gh-pages
