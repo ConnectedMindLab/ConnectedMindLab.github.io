@@ -51,6 +51,7 @@ jobs:
         run: |
           echo "Hugo Cache Dir: $(hugo config | grep cachedir)"
           hugo --minify --baseURL "${{ steps.pages.outputs.base_url }}/"
+          cp static/index.html public/index.html
       - name: Upload artifact
         uses: actions/upload-pages-artifact@v3
         with:
