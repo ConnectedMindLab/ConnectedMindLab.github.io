@@ -4,6 +4,10 @@ date: 2026-07-02
 description: "DSM 진단 체계의 한계를 넘어 RDoC, 트랜스다이어그노스틱 접근, 인지모델을 통해 정신병리를 이해하고 개인 맞춤형 인지훈련을 설계하는 ConnectedMind의 임상 철학을 소개합니다."
 canonical: "https://connectedmindlab.github.io/ko/column/beyond-dsm/"
 tags: ["뉴로피드백", "인지훈련", "DSM", "RDoC", "정신병리", "인지모델"]
+image:
+  filename: featured.png
+  focal_point: Smart
+  preview_only: false
 ---
 
 ## 1. 진단 체계의 유용성과 그 한계

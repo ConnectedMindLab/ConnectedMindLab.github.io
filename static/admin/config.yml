@@ -1,0 +1,89 @@
+backend:
+  name: git-gateway
+  branch: main
+
+# 미디어 기본 경로 (이미지가 없는 글용)
+media_folder: "static/uploads"
+public_folder: "/uploads"
+
+locale: ko
+
+# 편집기 설정
+editor:
+  preview: true
+
+collections:
+  - name: "column"
+    label: "인지과학칼럼"
+    label_singular: "칼럼 글"
+    folder: "content/ko/column"
+    create: true
+    path: "{{slug}}/index"
+    # 이미지를 글 폴더(페이지 번들) 안에 저장
+    media_folder: ""
+    public_folder: ""
+    slug: "{{slug}}"
+    summary: "{{title}} — {{date}}"
+    sortable_fields: ["date", "title"]
+    view_groups:
+      - label: "날짜순"
+        field: date
+
+    fields:
+      - label: "제목"
+        name: "title"
+        widget: "string"
+        hint: "칼럼 제목을 입력하세요"
+
+      - label: "날짜"
+        name: "date"
+        widget: "datetime"
+        format: "YYYY-MM-DD"
+        date_format: "YYYY년 MM월 DD일"
+        time_format: false
+        default: ""
+
+      - label: "한 줄 요약"
+        name: "description"
+        widget: "text"
+        required: false
+        hint: "목록 페이지와 검색 결과에 표시되는 소개글 (1~2문장)"
+
+      - label: "태그"
+        name: "tags"
+        widget: "list"
+        required: false
+        hint: "관련 키워드 (예: 뉴로피드백, 주의력, HRV)"
+        field:
+          label: "태그"
+          name: "tag"
+          widget: "string"
+
+      - label: "대표 이미지"
+        name: "image"
+        widget: "object"
+        required: false
+        collapsed: false
+        hint: "목록과 본문 상단에 표시되는 헤더 이미지"
+        fields:
+          - label: "이미지 파일"
+            name: "filename"
+            widget: "image"
+            required: false
+            hint: "권장 비율 16:9, 최소 800×450px"
+            media_folder: ""
+            public_folder: ""
+          - label: "초점"
+            name: "focal_point"
+            widget: "hidden"
+            default: "Smart"
+          - label: "preview_only"
+            name: "preview_only"
+            widget: "hidden"
+            default: false
+
+      - label: "본문"
+        name: "body"
+        widget: "markdown"
+        hint: "칼럼 본문을 작성하세요. 마크다운 문법을 사용할 수 있습니다."
+        modes: ["rich_text", "raw"]
