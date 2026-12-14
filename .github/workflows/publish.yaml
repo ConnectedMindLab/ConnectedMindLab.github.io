@@ -4,10 +4,7 @@ env:
   WC_HUGO_VERSION: '0.135.0'
 
 on:
-  # Trigger the workflow every time you push to the `main` branch
-  push:
-    branches: ["main"]
-  # Allows you to run this workflow manually from the Actions tab on GitHub.
+  # Disabled: hugo.yml handles deployment to gh-pages
   workflow_dispatch:
 
 # Provide permission to clone the repo and deploy it to GitHub Pages
