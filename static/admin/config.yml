@@ -52,6 +52,23 @@ collections:
         required: false
         hint: "목록 페이지와 검색 결과에 표시되는 소개글 (1~2문장)"
 
+      - label: "카테고리"
+        name: "categories"
+        widget: "select"
+        required: false
+        multiple: true
+        min: 0
+        max: 1
+        hint: "글이 속하는 카테고리 하나를 선택하세요"
+        options:
+          - { label: "주의력과 실행기능", value: "attention-executive" }
+          - { label: "인지 발달과 영재성", value: "development-giftedness" }
+          - { label: "정서와 자기조절", value: "emotion-self-regulation" }
+          - { label: "수행의 인지과학", value: "science-of-performance" }
+          - { label: "인지적 피로와 회복", value: "cognitive-fatigue-recovery" }
+          - { label: "관계와 사회적 뇌", value: "social-neuroscience" }
+          - { label: "뇌와 생체신호의 과학", value: "brain-physiological-science" }
+
       - label: "태그"
         name: "tags"
         widget: "list"
