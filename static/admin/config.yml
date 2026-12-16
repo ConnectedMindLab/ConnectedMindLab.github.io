@@ -1,6 +1,9 @@
 backend:
-  name: git-gateway
+  name: github
+  repo: ConnectedMindLab/ConnectedMindLab.github.io
   branch: main
+  base_url: https://api.netlify.com
+  auth_endpoint: auth
 
 # 미디어 기본 경로 (이미지가 없는 글용)
 media_folder: "static/uploads"
