@@ -39,7 +39,8 @@ exports.handler = async (event) => {
     }
   }
 
-  const msg = JSON.stringify({ token, provider: 'github' })
+  const content = JSON.stringify({ token, provider: 'github' })
+  const successMsg = `authorization:github:success:${content}`
 
   return {
     statusCode: 200,
@@ -47,16 +48,16 @@ exports.handler = async (event) => {
     body: `<!doctype html><html><body>
 <script>
 (function() {
-  var message = 'authorization:github:success:' + ${JSON.stringify(msg)};
-  if (window.opener) {
-    window.opener.postMessage(message, '*');
-    window.close();
-  } else {
-    document.getElementById('status').textContent = 'opener not found — ' + message;
+  function receiveMessage(e) {
+    if (e.data === 'authorizing:github') {
+      window.opener.postMessage(${JSON.stringify(successMsg)}, e.origin);
+    }
   }
+  window.addEventListener('message', receiveMessage, false);
+  window.opener.postMessage('authorizing:github', '*');
 })();
 </script>
-<p id="status">Processing...</p>
+<p>Authenticating...</p>
 </body></html>`,
   }
 }
