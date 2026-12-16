@@ -61,13 +61,14 @@ collections:
         max: 1
         hint: "글이 속하는 카테고리 하나를 선택하세요"
         options:
-          - { label: "주의력과 실행기능", value: "attention-executive" }
+          - { label: "집중력과 실행기능", value: "attention-executive" }
           - { label: "인지 발달과 영재성", value: "development-giftedness" }
           - { label: "정서와 자기조절", value: "emotion-self-regulation" }
-          - { label: "수행의 인지과학", value: "science-of-performance" }
-          - { label: "인지적 피로와 회복", value: "cognitive-fatigue-recovery" }
+          - { label: "음악·스포츠 수행의 과학", value: "science-of-performance" }
+          - { label: "번아웃과 인지적 회복", value: "cognitive-fatigue-recovery" }
           - { label: "관계와 사회적 뇌", value: "social-neuroscience" }
-          - { label: "뇌와 생체신호의 과학", value: "brain-physiological-science" }
+          - { label: "뇌파와 생체신호의 과학", value: "brain-physiological-science" }
+          - { label: "인지과학과 심리치료", value: "cognitive-psychotherapy" }
 
       - label: "태그"
         name: "tags"
