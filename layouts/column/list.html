@@ -10,11 +10,6 @@
   max-width: 900px;
   margin: 0 auto;
 }
-.cat-grid > a:last-child:nth-child(odd) {
-  grid-column: 1 / -1;
-  max-width: 440px;
-  justify-self: center;
-}
 .cat-card {
   display: flex;
   flex-direction: column;
@@ -25,26 +20,52 @@
   transition: transform 0.2s, box-shadow 0.2s;
 }
 .cat-card:hover { transform: translateY(-3px); box-shadow: 0 8px 32px rgba(0,0,0,0.2); }
-.cat-card img {
-  width: 100%;
-  display: block;
-  object-fit: cover;
-}
-.cat-info {
-  padding: 1.2rem 1.4rem 1.1rem;
-}
-.c-dg  .cat-info { background: #1a3728; color: #e8ede8; }
-.c-lt  .cat-info { background: #eceade; color: #1a2e1a; }
-.c-dn  .cat-info { background: #1a2338; color: #dce3ef; }
-.c-dt  .cat-info { background: #1a3030; color: #d8eded; }
+.cat-card img { width: 100%; display: block; object-fit: cover; }
+.cat-info { padding: 1.2rem 1.4rem 1.1rem; }
+.c-dg .cat-info { background: #1a3728; color: #e8ede8; }
+.c-lt .cat-info { background: #eceade; color: #1a2e1a; }
+.c-dn .cat-info { background: #1a2338; color: #dce3ef; }
+.c-dt .cat-info { background: #1a3030; color: #d8eded; }
 .cat-num   { font-size: 0.7rem; letter-spacing: 0.08em; opacity: 0.6; margin-bottom: 0.3rem; }
 .cat-title { font-size: 1.3rem; font-weight: 700; margin-bottom: 0.5rem; line-height: 1.25; }
 .cat-kw    { font-size: 0.8rem; opacity: 0.7; }
 .cat-hr    { border: none; border-top: 1px solid currentColor; opacity: 0.2; margin: 0.5rem 0; }
 .cat-brand { font-size: 0.75rem; opacity: 0.55; }
+
+/* Recent articles */
+.recent-articles {
+  max-width: 900px;
+  margin: 3rem auto 0;
+}
+.recent-articles h2 {
+  font-size: 1.3rem;
+  font-weight: 700;
+  color: #1a2e1a;
+  margin-bottom: 1.2rem;
+  padding-bottom: 0.6rem;
+  border-bottom: 2px solid #1a2e1a;
+}
+.article-list { list-style: none; padding: 0; margin: 0; }
+.article-list li {
+  border-bottom: 1px solid rgba(26,46,26,0.15);
+}
+.article-list a {
+  display: flex;
+  align-items: baseline;
+  gap: 1rem;
+  padding: 1rem 0.2rem;
+  text-decoration: none;
+  color: #1a2e1a;
+  transition: color 0.15s;
+}
+.article-list a:hover { color: #2e6b4e; }
+.article-date { font-size: 0.8rem; color: #888; white-space: nowrap; flex-shrink: 0; }
+.article-title { font-size: 1.05rem; font-weight: 600; }
+.article-desc  { font-size: 0.85rem; color: #666; margin-top: 0.15rem; }
+
 @media (max-width: 600px) {
   .cat-grid { grid-template-columns: 1fr; }
-  .cat-grid > a:last-child:nth-child(odd) { grid-column: auto; max-width: 100%; }
+  .article-list a { flex-direction: column; gap: 0.2rem; }
 }
 </style>
 
@@ -131,6 +152,40 @@
       </div>
     </a>
 
+    <a href="{{ relLangURL "/category/cognitive-psychotherapy/" }}" class="cat-card c-lt">
+      <img src="/images/column-categories/08_psychotherapy.png" alt="인지과학과 심리치료">
+      <div class="cat-info">
+        <div class="cat-num">08 / COGNITIVE SCIENCE &amp; PSYCHOTHERAPY</div>
+        <div class="cat-title">인지과학과 심리치료</div>
+        <div class="cat-kw">애착 · 정서 · 인지적 변화 · 치료 과정</div>
+        <hr class="cat-hr">
+        <div class="cat-brand">Brain PT Studio 대치</div>
+      </div>
+    </a>
+
   </div>
+
+  {{/* Recent articles */}}
+  {{ $pages := where .Site.RegularPages "Section" "column" }}
+  {{ $pages = $pages.ByDate.Reverse }}
+  {{ if $pages }}
+  <div class="recent-articles">
+    <h2>최신 글</h2>
+    <ul class="article-list">
+      {{ range $pages }}
+      <li>
+        <a href="{{ .RelPermalink }}">
+          <span class="article-date">{{ .Date.Format "2006. 01. 02." }}</span>
+          <div>
+            <div class="article-title">{{ .Title }}</div>
+            {{ with .Description }}<div class="article-desc">{{ . }}</div>{{ end }}
+          </div>
+        </a>
+      </li>
+      {{ end }}
+    </ul>
+  </div>
+  {{ end }}
+
 </div>
 {{ end }}
