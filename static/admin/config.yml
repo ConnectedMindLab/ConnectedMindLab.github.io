@@ -2,7 +2,7 @@ backend:
   name: github
   repo: ConnectedMindLab/ConnectedMindLab.github.io
   branch: main
-  base_url: https://connectedmindlab-github-io.netlify.app
+  base_url: https://brainptstudio.com
   auth_endpoint: .netlify/functions/auth
 
 # 미디어 기본 경로 (이미지가 없는 글용)
