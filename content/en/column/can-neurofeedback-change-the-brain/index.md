@@ -71,6 +71,14 @@ It should be noted, however, that observing a change in a particular brainwave f
 
 ---
 
+**Further Reading**
+
+If the brain can change, what exactly should we be training? Before asking whether a child's attention is good or poor, it helps to understand the six distinct dimensions of attentional regulation — explored in the column below.
+
+→ [My Child Can Watch YouTube for Hours but Can't Read for 10 Minutes — Is This an Attention Problem?](/en/column/attention-and-self-regulation/)
+
+---
+
 ## References
 
 Bi, G. Q., & Poo, M. M. (2001). Synaptic modification by correlated activity: Hebb's postulate revisited. *Annual Review of Neuroscience, 24*, 139–166. https://doi.org/10.1146/annurev.neuro.24.1.139

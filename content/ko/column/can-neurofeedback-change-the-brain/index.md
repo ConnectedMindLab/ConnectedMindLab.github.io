@@ -73,6 +73,14 @@ Brain PT Studio 대치
 
 ---
 
+**함께 읽으면 좋은 칼럼**
+
+뇌가 변화할 수 있다면, 우리는 무엇을 훈련해야 할까요? 주의력을 단순히 좋고 나쁨으로 판단하기 전에, 주의 조절의 여섯 가지 차원을 살펴본 아래 글을 함께 읽어 보세요.
+
+→ [유튜브는 한 시간도 보는데 책은 10분도 읽지 못하는 아이, 집중력이 부족한 걸까요? — 주의 조절의 여섯 가지 차원](/ko/column/attention-and-self-regulation/)
+
+---
+
 ## 참고문헌
 
 Bi, G. Q., & Poo, M. M. (2001). Synaptic modification by correlated activity: Hebb's postulate revisited. *Annual Review of Neuroscience, 24*, 139–166. https://doi.org/10.1146/annurev.neuro.24.1.139
