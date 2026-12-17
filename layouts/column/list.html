@@ -19,7 +19,8 @@
   color: inherit;
   transition: transform 0.2s, box-shadow 0.2s;
 }
-.cat-card:hover { transform: translateY(-3px); box-shadow: 0 8px 32px rgba(0,0,0,0.2); }
+a.cat-card:hover { transform: translateY(-3px); box-shadow: 0 8px 32px rgba(0,0,0,0.2); }
+div.cat-card { cursor: default; }
 .cat-card img { width: 100%; display: block; object-fit: cover; }
 .cat-info { padding: 1.2rem 1.4rem 1.1rem; }
 .c-dg .cat-info { background: #1a3728; color: #e8ede8; }
@@ -30,7 +31,8 @@
 .cat-title { font-size: 1.3rem; font-weight: 700; margin-bottom: 0.5rem; line-height: 1.25; }
 .cat-kw    { font-size: 0.8rem; opacity: 0.7; }
 .cat-hr    { border: none; border-top: 1px solid currentColor; opacity: 0.2; margin: 0.5rem 0; }
-.cat-brand { font-size: 0.75rem; opacity: 0.55; }
+.cat-brand { font-size: 0.75rem; opacity: 0.55; display: flex; justify-content: space-between; align-items: center; }
+.cat-status { font-size: 0.75rem; opacity: 0.55; }
 
 /* Recent articles */
 .recent-articles {
@@ -71,95 +73,106 @@
   <h1>{{ .Title }}</h1>
   <p class="col-subtitle">{{ .Content | plainify }}</p>
 
+  {{/* Pre-compute column pages once */}}
+  {{ $col := where .Site.RegularPages "Section" "column" }}
+
   <div class="cat-grid">
 
-    <a href="{{ relLangURL "/category/attention-executive/" }}" class="cat-card c-dg">
+    {{ $ok := gt (len (where $col ".Params.categories" "intersect" (slice "attention-executive"))) 0 }}
+    {{ if $ok }}<a href="{{ relLangURL "/category/attention-executive/" }}" class="cat-card c-dg">{{ else }}<div class="cat-card c-dg">{{ end }}
       <img src="/images/column-categories/01_attention.png" alt="집중력과 실행기능">
       <div class="cat-info">
         <div class="cat-num">01 / ATTENTION &amp; EXECUTIVE FUNCTION</div>
         <div class="cat-title">집중력과 실행기능</div>
         <div class="cat-kw">주의력 · 작업기억 · 억제 · 계획 · 학습 · 미디어</div>
         <hr class="cat-hr">
-        <div class="cat-brand">Brain PT Studio 대치</div>
+        <div class="cat-brand"><span>Brain PT Studio 대치</span><span class="cat-status">{{ if $ok }}칼럼 읽기 →{{ else }}칼럼 준비 중{{ end }}</span></div>
       </div>
-    </a>
+    {{ if $ok }}</a>{{ else }}</div>{{ end }}
 
-    <a href="{{ relLangURL "/category/development-giftedness/" }}" class="cat-card c-lt">
+    {{ $ok = gt (len (where $col ".Params.categories" "intersect" (slice "development-giftedness"))) 0 }}
+    {{ if $ok }}<a href="{{ relLangURL "/category/development-giftedness/" }}" class="cat-card c-lt">{{ else }}<div class="cat-card c-lt">{{ end }}
       <img src="/images/column-categories/02_development.png" alt="인지 발달과 영재성">
       <div class="cat-info">
         <div class="cat-num">02 / COGNITIVE DEVELOPMENT &amp; GIFTEDNESS</div>
         <div class="cat-title">인지 발달과 영재성</div>
         <div class="cat-kw">아동·청소년 발달 · 영재성 · 비동시적 발달 · 인지적 잠재력</div>
         <hr class="cat-hr">
-        <div class="cat-brand">Brain PT Studio 대치</div>
+        <div class="cat-brand"><span>Brain PT Studio 대치</span><span class="cat-status">{{ if $ok }}칼럼 읽기 →{{ else }}칼럼 준비 중{{ end }}</span></div>
       </div>
-    </a>
+    {{ if $ok }}</a>{{ else }}</div>{{ end }}
 
-    <a href="{{ relLangURL "/category/emotion-self-regulation/" }}" class="cat-card c-dn">
+    {{ $ok = gt (len (where $col ".Params.categories" "intersect" (slice "emotion-self-regulation"))) 0 }}
+    {{ if $ok }}<a href="{{ relLangURL "/category/emotion-self-regulation/" }}" class="cat-card c-dn">{{ else }}<div class="cat-card c-dn">{{ end }}
       <img src="/images/column-categories/03_regulation.png" alt="정서와 자기조절">
       <div class="cat-info">
         <div class="cat-num">03 / EMOTION &amp; SELF-REGULATION</div>
         <div class="cat-title">정서와 자기조절</div>
         <div class="cat-kw">불안 · 충동성 · 각성 · 정서적 반응성 · 자기조절</div>
         <hr class="cat-hr">
-        <div class="cat-brand">Brain PT Studio 대치</div>
+        <div class="cat-brand"><span>Brain PT Studio 대치</span><span class="cat-status">{{ if $ok }}칼럼 읽기 →{{ else }}칼럼 준비 중{{ end }}</span></div>
       </div>
-    </a>
+    {{ if $ok }}</a>{{ else }}</div>{{ end }}
 
-    <a href="{{ relLangURL "/category/science-of-performance/" }}" class="cat-card c-lt">
+    {{ $ok = gt (len (where $col ".Params.categories" "intersect" (slice "science-of-performance"))) 0 }}
+    {{ if $ok }}<a href="{{ relLangURL "/category/science-of-performance/" }}" class="cat-card c-lt">{{ else }}<div class="cat-card c-lt">{{ end }}
       <img src="/images/column-categories/04_performance.png" alt="음악·스포츠 수행의 과학">
       <div class="cat-info">
         <div class="cat-num">04 / COGNITIVE SCIENCE OF PERFORMANCE</div>
         <div class="cat-title">음악·스포츠 수행의 과학</div>
         <div class="cat-kw">몰입 · 타이밍 · 운동 계획 · 감각운동 통합 · 실전 수행</div>
         <hr class="cat-hr">
-        <div class="cat-brand">Brain PT Studio 대치</div>
+        <div class="cat-brand"><span>Brain PT Studio 대치</span><span class="cat-status">{{ if $ok }}칼럼 읽기 →{{ else }}칼럼 준비 중{{ end }}</span></div>
       </div>
-    </a>
+    {{ if $ok }}</a>{{ else }}</div>{{ end }}
 
-    <a href="{{ relLangURL "/category/cognitive-fatigue-recovery/" }}" class="cat-card c-dt">
+    {{ $ok = gt (len (where $col ".Params.categories" "intersect" (slice "cognitive-fatigue-recovery"))) 0 }}
+    {{ if $ok }}<a href="{{ relLangURL "/category/cognitive-fatigue-recovery/" }}" class="cat-card c-dt">{{ else }}<div class="cat-card c-dt">{{ end }}
       <img src="/images/column-categories/05_recovery.png" alt="번아웃과 인지적 회복">
       <div class="cat-info">
         <div class="cat-num">05 / COGNITIVE FATIGUE &amp; RECOVERY</div>
         <div class="cat-title">번아웃과 인지적 회복</div>
         <div class="cat-kw">인지적 피로 · 만성 스트레스 · 수면 · 번아웃 · 회복</div>
         <hr class="cat-hr">
-        <div class="cat-brand">Brain PT Studio 대치</div>
+        <div class="cat-brand"><span>Brain PT Studio 대치</span><span class="cat-status">{{ if $ok }}칼럼 읽기 →{{ else }}칼럼 준비 중{{ end }}</span></div>
       </div>
-    </a>
+    {{ if $ok }}</a>{{ else }}</div>{{ end }}
 
-    <a href="{{ relLangURL "/category/social-neuroscience/" }}" class="cat-card c-lt">
+    {{ $ok = gt (len (where $col ".Params.categories" "intersect" (slice "social-neuroscience"))) 0 }}
+    {{ if $ok }}<a href="{{ relLangURL "/category/social-neuroscience/" }}" class="cat-card c-lt">{{ else }}<div class="cat-card c-lt">{{ end }}
       <img src="/images/column-categories/06_relationships.png" alt="관계와 사회적 뇌">
       <div class="cat-info">
         <div class="cat-num">06 / RELATIONSHIPS &amp; SOCIAL BRAIN</div>
         <div class="cat-title">관계와 사회적 뇌</div>
         <div class="cat-kw">애착 · 부모·자녀 관계 · 신뢰 · 공동조절 · 대인간 동기화</div>
         <hr class="cat-hr">
-        <div class="cat-brand">Brain PT Studio 대치</div>
+        <div class="cat-brand"><span>Brain PT Studio 대치</span><span class="cat-status">{{ if $ok }}칼럼 읽기 →{{ else }}칼럼 준비 중{{ end }}</span></div>
       </div>
-    </a>
+    {{ if $ok }}</a>{{ else }}</div>{{ end }}
 
-    <a href="{{ relLangURL "/category/brain-physiological-science/" }}" class="cat-card c-dn">
+    {{ $ok = gt (len (where $col ".Params.categories" "intersect" (slice "brain-physiological-science"))) 0 }}
+    {{ if $ok }}<a href="{{ relLangURL "/category/brain-physiological-science/" }}" class="cat-card c-dn">{{ else }}<div class="cat-card c-dn">{{ end }}
       <img src="/images/column-categories/07_physiology.png" alt="뇌파와 생체신호의 과학">
       <div class="cat-info">
         <div class="cat-num">07 / BRAIN &amp; PSYCHOPHYSIOLOGY</div>
         <div class="cat-title">뇌파와 생체신호의 과학</div>
         <div class="cat-kw">EEG · HRV · 자율신경계 · 뉴로피드백 · 바이오피드백</div>
         <hr class="cat-hr">
-        <div class="cat-brand">Brain PT Studio 대치</div>
+        <div class="cat-brand"><span>Brain PT Studio 대치</span><span class="cat-status">{{ if $ok }}칼럼 읽기 →{{ else }}칼럼 준비 중{{ end }}</span></div>
       </div>
-    </a>
+    {{ if $ok }}</a>{{ else }}</div>{{ end }}
 
-    <a href="{{ relLangURL "/category/cognitive-psychotherapy/" }}" class="cat-card c-lt">
+    {{ $ok = gt (len (where $col ".Params.categories" "intersect" (slice "cognitive-psychotherapy"))) 0 }}
+    {{ if $ok }}<a href="{{ relLangURL "/category/cognitive-psychotherapy/" }}" class="cat-card c-lt">{{ else }}<div class="cat-card c-lt">{{ end }}
       <img src="/images/column-categories/08_psychotherapy.png" alt="인지과학과 심리치료">
       <div class="cat-info">
         <div class="cat-num">08 / COGNITIVE SCIENCE &amp; PSYCHOTHERAPY</div>
         <div class="cat-title">인지과학과 심리치료</div>
         <div class="cat-kw">내적 작동 모델 · 기억과 정서 · 치료적 관계 · 심리적 변화의 기전</div>
         <hr class="cat-hr">
-        <div class="cat-brand">Brain PT Studio 대치</div>
+        <div class="cat-brand"><span>Brain PT Studio 대치</span><span class="cat-status">{{ if $ok }}칼럼 읽기 →{{ else }}칼럼 준비 중{{ end }}</span></div>
       </div>
-    </a>
+    {{ if $ok }}</a>{{ else }}</div>{{ end }}
 
   </div>
 
