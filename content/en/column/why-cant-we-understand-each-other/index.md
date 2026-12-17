@@ -59,7 +59,17 @@ What close relationships call for, then, is not indifference to each other, but 
 
 ---
 
+**Further Reading**
+
+Misunderstandings between parents and adolescents often stem from the same mechanism — different internal models of the same event. If conversations with a teenager feel especially difficult, the article below explores why.
+
+→ [My Teenager Gets Angry Every Time I Mention Studying — How Should We Talk? — The Adolescent Brain, Cognitive Attribution, and Parental Emotional Independence](/en/column/adolescent-conflict-and-parental-independence/)
+
+---
+
 ## References
+
+<div style="font-size:0.85em; line-height:1.7;">
 
 Aron, A., Aron, E. N., & Smollan, D. (1992). Inclusion of Other in the Self Scale and the structure of interpersonal closeness. *Journal of Personality and Social Psychology, 63*(4), 596–612. https://doi.org/10.1037/0022-3514.63.4.596
 
@@ -92,3 +102,5 @@ Meyer, M. L., Masten, C. L., Ma, Y., Wang, C., Shi, Z., Eisenberger, N. I., & Ha
 Singer, T., Seymour, B., O'Doherty, J., Kaube, H., Dolan, R. J., & Frith, C. D. (2004). Empathy for pain involves the affective but not sensory components of pain. *Science, 303*(5661), 1157–1162. https://doi.org/10.1126/science.1093535
 
 Woo, C.-W., Koban, L., Kross, E., Lindquist, M. A., Banich, M. T., Ruzic, L., Andrews-Hanna, J. R., & Wager, T. D. (2014). Separate neural representations for physical pain and social rejection. *Nature Communications, 5*, Article 5380. https://doi.org/10.1038/ncomms6380
+
+</div>

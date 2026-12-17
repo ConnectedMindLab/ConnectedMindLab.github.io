@@ -75,7 +75,17 @@ Wuyts와 동료들(2015)은 자녀를 성공적으로 키워야 한다는 사회
 
 ---
 
+**함께 읽으면 좋은 칼럼**
+
+가까운 관계일수록 왜 말이 더 잘 통하지 않는지, 뇌과학의 관점에서 살펴본 아래 글을 함께 읽어 보세요.
+
+→ [가장 가까운 사이인데, 왜 말이 통하지 않을까요? — 관계 갈등과 뇌, 사회인지의 과학](/ko/column/why-cant-we-understand-each-other/)
+
+---
+
 ## 참고문헌
+
+<div style="font-size:0.85em; line-height:1.7;">
 
 Barrett, L. F. (2017). The theory of constructed emotion: An active inference account of interoception and categorization. *Social Cognitive and Affective Neuroscience, 12*(1), 1–23. https://doi.org/10.1093/scan/nsw154
 
@@ -94,3 +104,5 @@ Smetana, J. G., & Asquith, P. (1994). Adolescents' and parents' conceptions of p
 Vansteenkiste, M., Soenens, B., Van Petegem, S., & Duriez, B. (2014). Longitudinal associations between adolescent perceived degree and style of parental prohibition and internalization and defiance. *Developmental Psychology, 50*(1), 229–236. https://doi.org/10.1037/a0032972
 
 Wuyts, D., Vansteenkiste, M., Soenens, B., & Assor, A. (2015). An examination of the dynamics involved in parental child-invested contingent self-esteem. *Parenting, 15*(2), 55–74. https://doi.org/10.1080/15295192.2015.1020135
+
+</div>

@@ -59,7 +59,17 @@ Brain PT Studio 대치
 
 ---
 
+**함께 읽으면 좋은 칼럼**
+
+부모와 자녀 사이의 오해도 서로 다른 내적 모델에서 비롯됩니다. 사춘기 자녀와의 대화가 어렵게 느껴진다면 아래 글을 함께 읽어 보세요.
+
+→ [공부하라는 말만 하면 화내는 사춘기 아이, 어떻게 대화해야 할까요? — 사춘기 뇌의 발달과 인지적 해석, 부모의 정서적 독립](/ko/column/adolescent-conflict-and-parental-independence/)
+
+---
+
 ## 참고문헌
+
+<div style="font-size:0.85em; line-height:1.7;">
 
 Aron, A., Aron, E. N., & Smollan, D. (1992). Inclusion of Other in the Self Scale and the structure of interpersonal closeness. *Journal of Personality and Social Psychology, 63*(4), 596–612. https://doi.org/10.1037/0022-3514.63.4.596
 
@@ -92,3 +102,5 @@ Meyer, M. L., Masten, C. L., Ma, Y., Wang, C., Shi, Z., Eisenberger, N. I., & Ha
 Singer, T., Seymour, B., O'Doherty, J., Kaube, H., Dolan, R. J., & Frith, C. D. (2004). Empathy for pain involves the affective but not sensory components of pain. *Science, 303*(5661), 1157–1162. https://doi.org/10.1126/science.1093535
 
 Woo, C.-W., Koban, L., Kross, E., Lindquist, M. A., Banich, M. T., Ruzic, L., Andrews-Hanna, J. R., & Wager, T. D. (2014). Separate neural representations for physical pain and social rejection. *Nature Communications, 5*, Article 5380. https://doi.org/10.1038/ncomms6380
+
+</div>

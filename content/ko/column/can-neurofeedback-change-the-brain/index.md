@@ -83,6 +83,8 @@ Brain PT Studio 대치
 
 ## 참고문헌
 
+<div style="font-size:0.85em; line-height:1.7;">
+
 Bi, G. Q., & Poo, M. M. (2001). Synaptic modification by correlated activity: Hebb's postulate revisited. *Annual Review of Neuroscience, 24*, 139–166. https://doi.org/10.1146/annurev.neuro.24.1.139
 
 Gerstner, W., Lehmann, M., Liakoni, V., Corneil, D., & Brea, J. (2018). Eligibility traces and plasticity on behavioral time scales: Experimental support of neoHebbian three-factor learning rules. *Frontiers in Neural Circuits, 12*, Article 53. https://doi.org/10.3389/fncir.2018.00053
@@ -96,3 +98,5 @@ Seung, S. (2012). *Connectome: How the brain's wiring makes us who we are*. Houg
 Sitaram, R., Ros, T., Stoeckel, L., Haller, S., Scharnowski, F., Lewis-Peacock, J., Weiskopf, N., Blefari, M. L., Rana, M., Oblak, E., Birbaumer, N., & Sulzer, J. (2017). Closed-loop brain training: The science of neurofeedback. *Nature Reviews Neuroscience, 18*(2), 86–100. https://doi.org/10.1038/nrn.2016.164
 
 Sporns, O., Tononi, G., & Kötter, R. (2005). The human connectome: A structural description of the human brain. *PLoS Computational Biology, 1*(4), Article e42. https://doi.org/10.1371/journal.pcbi.0010042
+
+</div>
