@@ -31,6 +31,10 @@ A partner not responding when you share something can be interpreted in many way
 
 The process of inferring the cause or intention behind another person's behavior is called *attribution*. Research on marital conflict has found that partners who are less satisfied with their marriage tend to interpret each other's behavior more negatively (Bradbury & Fincham, 1990). Between parents and adolescents, a tendency to interpret each other's negative behavior as intentional and self-serving has also been linked to conflict (Grace et al., 1993). These interpretations are shaped by the *relational schemas* formed through repeated interpersonal experience (Baldwin, 1992).
 
+{{< figure src="figure01_world_models.png" alt="Accumulated experience (attachment, relationships, learning) shapes the inner world (world model: relational expectations and predictions), which together with the current event (words, expressions, actions) and current state (emotion, arousal, fatigue) feeds into interpretation and attribution. That interpretation leads to an emotional and behavioral response, which in turn changes the current state and, through the new relational experience, can update the inner world's relational expectations. Baldwin (1992); Bradbury & Fincham (1990); Lougheed (2020)" caption="Figure 1. An individual's information-processing model of the same event" >}}
+
+We interpret external events through the internal model shaped by accumulated experience and our current emotional and physiological state. The emotional and behavioral responses that follow in turn affect our own state, and new relational experiences can reinforce or revise our existing relational expectations (Baldwin, 1992; Bradbury & Fincham, 1990; Lougheed, 2020).
+
 ## 02. Why Do the Words of the People We Love Hurt the Most?
 
 Watching someone get hurt — even when we ourselves are unharmed — can make us flinch, or leave us with something that feels almost like our own pain. Watching a chair leg snap is one thing; watching someone's leg break is entirely different. We respond similarly when we see an animal in pain.
