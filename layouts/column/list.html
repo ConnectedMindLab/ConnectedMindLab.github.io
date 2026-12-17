@@ -3,7 +3,6 @@
 .col-landing { background: #f5f2eb; min-height: 80vh; padding: 3rem 1rem 5rem; }
 .col-landing h1 { font-size: 2.4rem; font-weight: 700; text-align: center; margin-bottom: 0.5rem; color: #1a2e1a; }
 .col-subtitle { text-align: center; color: #555; margin-bottom: 3rem; font-size: 1.05rem; }
-
 .cat-grid {
   display: grid;
   grid-template-columns: repeat(2, 1fr);
@@ -11,47 +10,51 @@
   max-width: 900px;
   margin: 0 auto;
 }
-
-/* Base card — shared by active and pending */
 .cat-card {
   display: flex;
   flex-direction: column;
-  background: #faf9f5;
-  border: 1px solid rgba(26,46,26,0.12);
-  border-radius: 16px;
+  border-radius: 12px;
   overflow: hidden;
-  color: #1a2e1a;
   text-decoration: none;
+  color: inherit;
+  transition: transform 0.2s, box-shadow 0.2s;
 }
-a.cat-card { transition: transform 0.2s, box-shadow 0.2s; cursor: pointer; }
-a.cat-card:hover { transform: translateY(-3px); box-shadow: 0 8px 32px rgba(0,0,0,0.12); }
-div.cat-card { cursor: default; opacity: 0.72; }
-
+.cat-card:hover { transform: translateY(-3px); box-shadow: 0 8px 32px rgba(0,0,0,0.2); }
 .cat-card img { width: 100%; display: block; object-fit: cover; }
-
-.cat-top  { padding: 1.2rem 1.4rem 0.8rem; }
-.cat-num  { font-size: 0.7rem; letter-spacing: 0.08em; color: #3a6b4a; opacity: 0.8; margin-bottom: 0.4rem; }
-.cat-title { font-size: 1.3rem; font-weight: 700; line-height: 1.25; }
-
-.cat-bottom { padding: 0.8rem 1.4rem 1.2rem; }
-.cat-kw  { font-size: 0.8rem; color: #555; }
-.cat-hr  { border: none; border-top: 1px solid rgba(26,46,26,0.15); margin: 0.7rem 0; }
-
-.cat-action        { font-size: 0.95rem; font-weight: 600; color: #1a3728; }
-.cat-action.pending { font-size: 0.9rem; font-weight: 400; color: #888; }
+.cat-info { padding: 1.2rem 1.4rem 1.1rem; }
+.c-dg .cat-info { background: #1a3728; color: #e8ede8; }
+.c-lt .cat-info { background: #eceade; color: #1a2e1a; }
+.c-dn .cat-info { background: #1a2338; color: #dce3ef; }
+.c-dt .cat-info { background: #1a3030; color: #d8eded; }
+.cat-num   { font-size: 0.7rem; letter-spacing: 0.08em; opacity: 0.6; margin-bottom: 0.3rem; }
+.cat-title { font-size: 1.3rem; font-weight: 700; margin-bottom: 0.5rem; line-height: 1.25; }
+.cat-kw    { font-size: 0.8rem; opacity: 0.7; }
+.cat-hr    { border: none; border-top: 1px solid currentColor; opacity: 0.2; margin: 0.5rem 0; }
+.cat-brand { font-size: 0.75rem; opacity: 0.55; }
 
 /* Recent articles */
-.recent-articles { max-width: 900px; margin: 3rem auto 0; }
+.recent-articles {
+  max-width: 900px;
+  margin: 3rem auto 0;
+}
 .recent-articles h2 {
-  font-size: 1.3rem; font-weight: 700; color: #1a2e1a;
-  margin-bottom: 1.2rem; padding-bottom: 0.6rem;
+  font-size: 1.3rem;
+  font-weight: 700;
+  color: #1a2e1a;
+  margin-bottom: 1.2rem;
+  padding-bottom: 0.6rem;
   border-bottom: 2px solid #1a2e1a;
 }
 .article-list { list-style: none; padding: 0; margin: 0; }
 .article-list li { border-bottom: 1px solid rgba(26,46,26,0.15); }
 .article-list a {
-  display: flex; align-items: baseline; gap: 1rem;
-  padding: 1rem 0.2rem; text-decoration: none; color: #1a2e1a; transition: color 0.15s;
+  display: flex;
+  align-items: baseline;
+  gap: 1rem;
+  padding: 1rem 0.2rem;
+  text-decoration: none;
+  color: #1a2e1a;
+  transition: color 0.15s;
 }
 .article-list a:hover { color: #2e6b4e; }
 .article-date  { font-size: 0.8rem; color: #888; white-space: nowrap; flex-shrink: 0; }
@@ -70,40 +73,93 @@ div.cat-card { cursor: default; opacity: 0.72; }
 
   <div class="cat-grid">
 
-    {{ $cats := slice
-      (dict "slug" "attention-executive"    "num" "01" "en" "ATTENTION &amp; EXECUTIVE FUNCTION"     "ko" "집중력과 실행기능"       "kw" "주의력 · 작업기억 · 억제 · 계획 · 학습 · 미디어"       "img" "/images/column-categories/01_attention.png")
-      (dict "slug" "development-giftedness" "num" "02" "en" "COGNITIVE DEVELOPMENT &amp; GIFTEDNESS" "ko" "인지 발달과 영재성"       "kw" "아동·청소년 발달 · 영재성 · 비동시적 발달 · 인지적 잠재력" "img" "/images/column-categories/02_development.png")
-      (dict "slug" "emotion-self-regulation" "num" "03" "en" "EMOTION &amp; SELF-REGULATION"         "ko" "정서와 자기조절"         "kw" "불안 · 충동성 · 각성 · 정서적 반응성 · 자기조절"           "img" "/images/column-categories/03_regulation.png")
-      (dict "slug" "science-of-performance" "num" "04" "en" "COGNITIVE SCIENCE OF PERFORMANCE"       "ko" "음악·스포츠 수행의 과학" "kw" "몰입 · 타이밍 · 운동 계획 · 감각운동 통합 · 실전 수행"      "img" "/images/column-categories/04_performance.png")
-      (dict "slug" "cognitive-fatigue-recovery" "num" "05" "en" "COGNITIVE FATIGUE &amp; RECOVERY"   "ko" "번아웃과 인지적 회복"   "kw" "인지적 피로 · 만성 스트레스 · 수면 · 번아웃 · 회복"        "img" "/images/column-categories/05_recovery.png")
-      (dict "slug" "social-neuroscience"    "num" "06" "en" "RELATIONSHIPS &amp; SOCIAL BRAIN"       "ko" "관계와 사회적 뇌"       "kw" "애착 · 부모·자녀 관계 · 신뢰 · 공동조절 · 대인간 동기화"   "img" "/images/column-categories/06_relationships.png")
-      (dict "slug" "brain-physiological-science" "num" "07" "en" "BRAIN &amp; PSYCHOPHYSIOLOGY"      "ko" "뇌파와 생체신호의 과학" "kw" "EEG · HRV · 자율신경계 · 뉴로피드백 · 바이오피드백"         "img" "/images/column-categories/07_physiology.png")
-      (dict "slug" "cognitive-psychotherapy" "num" "08" "en" "COGNITIVE SCIENCE &amp; PSYCHOTHERAPY" "ko" "인지과학과 심리치료"   "kw" "내적 작동 모델 · 기억과 정서 · 치료적 관계 · 심리적 변화의 기전" "img" "/images/column-categories/08_psychotherapy.png")
-    }}
+    <a href="{{ relLangURL "/category/attention-executive/" }}" class="cat-card c-dg">
+      <img src="/images/column-categories/01_attention.png" alt="집중력과 실행기능">
+      <div class="cat-info">
+        <div class="cat-num">01 / ATTENTION &amp; EXECUTIVE FUNCTION</div>
+        <div class="cat-title">집중력과 실행기능</div>
+        <div class="cat-kw">주의력 · 작업기억 · 억제 · 계획 · 학습 · 미디어</div>
+        <hr class="cat-hr">
+        <div class="cat-brand">Brain PT Studio 대치</div>
+      </div>
+    </a>
 
-    {{ range $cats }}
-      {{ $term := index $.Site.Taxonomies.category .slug }}
-      {{ $active := and $term (gt (len $term) 0) }}
+    <a href="{{ relLangURL "/category/development-giftedness/" }}" class="cat-card c-lt">
+      <img src="/images/column-categories/02_development.png" alt="인지 발달과 영재성">
+      <div class="cat-info">
+        <div class="cat-num">02 / COGNITIVE DEVELOPMENT &amp; GIFTEDNESS</div>
+        <div class="cat-title">인지 발달과 영재성</div>
+        <div class="cat-kw">아동·청소년 발달 · 영재성 · 비동시적 발달 · 인지적 잠재력</div>
+        <hr class="cat-hr">
+        <div class="cat-brand">Brain PT Studio 대치</div>
+      </div>
+    </a>
 
-      {{ if $active }}
-      <a href="{{ relLangURL (printf "/category/%s/" .slug) }}" class="cat-card">
-      {{ else }}
-      <div class="cat-card">
-      {{ end }}
-        <div class="cat-top">
-          <div class="cat-num">{{ .num }} / {{ .en | safeHTML }}</div>
-          <div class="cat-title">{{ .ko }}</div>
-        </div>
-        <img src="{{ .img }}" alt="{{ .ko }}">
-        <div class="cat-bottom">
-          <div class="cat-kw">{{ .kw }}</div>
-          <hr class="cat-hr">
-          <div class="cat-action{{ if not $active }} pending{{ end }}">
-            {{ if $active }}칼럼 읽기 →{{ else }}칼럼 준비 중{{ end }}
-          </div>
-        </div>
-      {{ if $active }}</a>{{ else }}</div>{{ end }}
-    {{ end }}
+    <a href="{{ relLangURL "/category/emotion-self-regulation/" }}" class="cat-card c-dn">
+      <img src="/images/column-categories/03_regulation.png" alt="정서와 자기조절">
+      <div class="cat-info">
+        <div class="cat-num">03 / EMOTION &amp; SELF-REGULATION</div>
+        <div class="cat-title">정서와 자기조절</div>
+        <div class="cat-kw">불안 · 충동성 · 각성 · 정서적 반응성 · 자기조절</div>
+        <hr class="cat-hr">
+        <div class="cat-brand">Brain PT Studio 대치</div>
+      </div>
+    </a>
+
+    <a href="{{ relLangURL "/category/science-of-performance/" }}" class="cat-card c-lt">
+      <img src="/images/column-categories/04_performance.png" alt="음악·스포츠 수행의 과학">
+      <div class="cat-info">
+        <div class="cat-num">04 / COGNITIVE SCIENCE OF PERFORMANCE</div>
+        <div class="cat-title">음악·스포츠 수행의 과학</div>
+        <div class="cat-kw">몰입 · 타이밍 · 운동 계획 · 감각운동 통합 · 실전 수행</div>
+        <hr class="cat-hr">
+        <div class="cat-brand">Brain PT Studio 대치</div>
+      </div>
+    </a>
+
+    <a href="{{ relLangURL "/category/cognitive-fatigue-recovery/" }}" class="cat-card c-dt">
+      <img src="/images/column-categories/05_recovery.png" alt="번아웃과 인지적 회복">
+      <div class="cat-info">
+        <div class="cat-num">05 / COGNITIVE FATIGUE &amp; RECOVERY</div>
+        <div class="cat-title">번아웃과 인지적 회복</div>
+        <div class="cat-kw">인지적 피로 · 만성 스트레스 · 수면 · 번아웃 · 회복</div>
+        <hr class="cat-hr">
+        <div class="cat-brand">Brain PT Studio 대치</div>
+      </div>
+    </a>
+
+    <a href="{{ relLangURL "/category/social-neuroscience/" }}" class="cat-card c-lt">
+      <img src="/images/column-categories/06_relationships.png" alt="관계와 사회적 뇌">
+      <div class="cat-info">
+        <div class="cat-num">06 / RELATIONSHIPS &amp; SOCIAL BRAIN</div>
+        <div class="cat-title">관계와 사회적 뇌</div>
+        <div class="cat-kw">애착 · 부모·자녀 관계 · 신뢰 · 공동조절 · 대인간 동기화</div>
+        <hr class="cat-hr">
+        <div class="cat-brand">Brain PT Studio 대치</div>
+      </div>
+    </a>
+
+    <a href="{{ relLangURL "/category/brain-physiological-science/" }}" class="cat-card c-dn">
+      <img src="/images/column-categories/07_physiology.png" alt="뇌파와 생체신호의 과학">
+      <div class="cat-info">
+        <div class="cat-num">07 / BRAIN &amp; PSYCHOPHYSIOLOGY</div>
+        <div class="cat-title">뇌파와 생체신호의 과학</div>
+        <div class="cat-kw">EEG · HRV · 자율신경계 · 뉴로피드백 · 바이오피드백</div>
+        <hr class="cat-hr">
+        <div class="cat-brand">Brain PT Studio 대치</div>
+      </div>
+    </a>
+
+    <a href="{{ relLangURL "/category/cognitive-psychotherapy/" }}" class="cat-card c-lt">
+      <img src="/images/column-categories/08_psychotherapy.png" alt="인지과학과 심리치료">
+      <div class="cat-info">
+        <div class="cat-num">08 / COGNITIVE SCIENCE &amp; PSYCHOTHERAPY</div>
+        <div class="cat-title">인지과학과 심리치료</div>
+        <div class="cat-kw">내적 작동 모델 · 기억과 정서 · 치료적 관계 · 심리적 변화의 기전</div>
+        <hr class="cat-hr">
+        <div class="cat-brand">Brain PT Studio 대치</div>
+      </div>
+    </a>
 
   </div>
 
