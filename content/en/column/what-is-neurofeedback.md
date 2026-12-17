@@ -2,6 +2,7 @@
 title: "How Does Neurofeedback Change the Brain?"
 date: 2026-07-01
 canonicalURL: "https://connectedmindlab.github.io/en/column/what-is-neurofeedback/"
+categories: ["brain-physiological-science"]
 ---
 
 (TODO: Content to be written)

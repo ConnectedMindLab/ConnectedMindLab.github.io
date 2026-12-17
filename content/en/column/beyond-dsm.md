@@ -3,6 +3,7 @@ title: "Beyond the DSM — Understanding and Training Psychopathology Through a 
 date: 2026-07-02
 description: "An introduction to ConnectedMind's clinical philosophy: moving beyond the DSM through RDoC, transdiagnostic frameworks, and cognitive models to design individualized cognitive training."
 canonical: "https://connectedmindlab.github.io/en/column/beyond-dsm/"
+categories: ["cognitive-psychotherapy"]
 tags: ["Neurofeedback", "Cognitive Training", "DSM", "RDoC", "Psychopathology", "Cognitive Model"]
 ---
 
