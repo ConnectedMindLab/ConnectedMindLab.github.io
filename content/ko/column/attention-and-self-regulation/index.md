@@ -66,6 +66,14 @@ Brain PT Studio 대치
 
 ---
 
+**함께 읽으면 좋은 칼럼**
+
+주의 조절 능력은 경험과 훈련을 통해 달라질 수 있습니다. 뇌는 어떤 원리로 변화하는지, 그리고 뉴로피드백이 뇌의 학습 과정에 어떻게 관여하는지 궁금하시다면 아래 글을 함께 읽어 보세요.
+
+→ [뉴로피드백은 정말 뇌를 바꿀 수 있을까요? — 헤비안 학습과 커넥톰, 생체신호를 통한 자기조절의 과학](/ko/column/can-neurofeedback-change-the-brain/)
+
+---
+
 ## 참고문헌
 
 Awh, E., Belopolsky, A. V., & Theeuwes, J. (2012). Top-down versus bottom-up attentional control: A failed theoretical dichotomy. *Trends in Cognitive Sciences, 16*(8), 437–443. https://doi.org/10.1016/j.tics.2012.06.010

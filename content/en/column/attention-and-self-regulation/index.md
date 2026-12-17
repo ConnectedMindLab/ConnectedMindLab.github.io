@@ -64,6 +64,14 @@ In the next column, we will explore what reading, playing a musical instrument, 
 
 ---
 
+**Further Reading**
+
+Attentional regulation can change through experience and training. If you are curious about how the brain changes at a neurological level — and how neurofeedback engages the brain's own learning processes — the column below is a natural companion to this one.
+
+→ [Can Neurofeedback Really Change the Brain? — Hebbian Learning, the Connectome, and the Science of Self-Regulation Through Physiological Signals](/en/column/can-neurofeedback-change-the-brain/)
+
+---
+
 ## References
 
 Awh, E., Belopolsky, A. V., & Theeuwes, J. (2012). Top-down versus bottom-up attentional control: A failed theoretical dichotomy. *Trends in Cognitive Sciences, 16*(8), 437–443. https://doi.org/10.1016/j.tics.2012.06.010
