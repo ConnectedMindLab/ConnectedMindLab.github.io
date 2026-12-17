@@ -6,7 +6,7 @@ categories: ["attention-executive"]
 tags: ["Attention", "Focus", "Executive Function", "Self-Regulation", "Bottom-Up Attention", "Top-Down Attention", "Digital Media"]
 ---
 
-Jeongeun Lee | Ph.D. in Cognitive Science, Seoul National University  
+Jeongeun Lee | Ph.D. in Cognitive Science  
 Brain PT Studio Daechi
 
 ---
