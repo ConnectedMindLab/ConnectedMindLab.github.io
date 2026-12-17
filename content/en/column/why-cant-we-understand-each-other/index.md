@@ -83,6 +83,8 @@ Franklin, R. G., Jr., Nelson, A. J., Baker, M., Beeney, J. E., Vescio, T. K., Le
 
 Grace, N. C., Kelley, M. L., & McCain, A. P. (1993). Attribution processes in mother-adolescent conflict. *Journal of Abnormal Child Psychology, 21*(2), 199–211. https://doi.org/10.1007/BF00911316
 
+Lougheed, J. P. (2020). Parent–adolescent dyads as temporal interpersonal emotion systems. *Journal of Research on Adolescence, 30*(1), 26–40. https://doi.org/10.1111/jora.12526
+
 Kross, E., Berman, M. G., Mischel, W., Smith, E. E., & Wager, T. D. (2011). Social rejection shares somatosensory representations with physical pain. *Proceedings of the National Academy of Sciences, 108*(15), 6270–6275. https://doi.org/10.1073/pnas.1102693108
 
 Meyer, M. L., Masten, C. L., Ma, Y., Wang, C., Shi, Z., Eisenberger, N. I., & Han, S. (2013). Empathy for the social suffering of friends and strangers recruits distinct patterns of brain activation. *Social Cognitive and Affective Neuroscience, 8*(4), 446–454. https://doi.org/10.1093/scan/nss019
