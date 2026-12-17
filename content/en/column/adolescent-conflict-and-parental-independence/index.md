@@ -81,6 +81,10 @@ The same question — why do people who care about each other so often fail to u
 
 → [The People Closest to Us — Why Can't We Understand Each Other? — Relationship Conflict, the Brain, and the Science of Social Cognition](/en/column/why-cant-we-understand-each-other/)
 
+If emotion regulation during conflict feels difficult, it may also be worth exploring how the capacity for self-regulation can be trained at the level of the brain.
+
+→ [Can Neurofeedback Really Change the Brain? — Hebbian Learning, the Connectome, and the Science of Self-Regulation Through Physiological Signals](/en/column/can-neurofeedback-change-the-brain/)
+
 ---
 
 ## References

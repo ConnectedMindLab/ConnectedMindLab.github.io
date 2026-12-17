@@ -79,6 +79,10 @@ Brain PT Studio 대치
 
 → [유튜브는 한 시간도 보는데 책은 10분도 읽지 못하는 아이, 집중력이 부족한 걸까요? — 주의 조절의 여섯 가지 차원](/ko/column/attention-and-self-regulation/)
 
+자기조절은 아이와의 관계에서도 핵심입니다. 사춘기 자녀와 갈등이 반복되는 이유를 뇌과학으로 살펴본 아래 글을 함께 읽어 보세요.
+
+→ [공부하라는 말만 하면 화내는 사춘기 아이, 어떻게 대화해야 할까요? — 사춘기 뇌의 발달과 인지적 해석, 부모의 정서적 독립](/ko/column/adolescent-conflict-and-parental-independence/)
+
 ---
 
 ## 참고문헌

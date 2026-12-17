@@ -77,6 +77,10 @@ If the brain can change, what exactly should we be training? Before asking wheth
 
 → [My Child Can Watch YouTube for Hours but Can't Read for 10 Minutes — Is This an Attention Problem?](/en/column/attention-and-self-regulation/)
 
+Self-regulation matters in relationships too. The article below examines why conflicts with adolescents repeat — and what the brain science behind it looks like.
+
+→ [My Teenager Gets Angry Every Time I Mention Studying — How Should We Talk? — The Adolescent Brain, Cognitive Attribution, and Parental Emotional Independence](/en/column/adolescent-conflict-and-parental-independence/)
+
 ---
 
 ## References
