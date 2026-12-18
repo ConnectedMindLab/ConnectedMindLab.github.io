@@ -81,7 +81,6 @@ sections:
         | Single Session | 250,000원 |
         | 20 Sessions | 220,000원 |
         | 40 Sessions | 200,000원 |
-        | Extended Session (상담·부모코칭 포함) | 290,000원 |
         | 상담·부모코칭 | 80,000원 |
         | 패키지 상담 추가 | +40,000원 |
 

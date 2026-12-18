@@ -84,7 +84,6 @@ or any other specific medical condition.
 | Single Session | 250,000 KRW |
 | 20 Sessions | 220,000 KRW |
 | 40 Sessions | 200,000 KRW |
-| Extended Session (consultation · parent coaching included) | 290,000 KRW |
 | Consultation · Parent Coaching | 80,000 KRW |
 | Package Consultation Add-on | +40,000 KRW |
 
