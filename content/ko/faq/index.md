@@ -141,11 +141,21 @@ HRV 바이오피드백, 호흡 훈련, 미주신경자극, 뉴로피드백을 �
 
 **비용은 어떻게 되나요?**
 
-- Initial Brain & Cognitive Assessment — 350,000원
-- Advanced Brain & Cognitive Profiling — 550,000원
-- Private Brain PT — 평가 후 개인별 프로그램 및 비용 안내
+**평가**
 
-Brain PT는 1회 230,000원이며, 10회(210만원) · 20회(380만원) · 40회(680만원) 패키지를 선택할 수 있습니다. 권장 과정은 평가 결과 후 개인별로 안내합니다.
+- Initial Brain & Cognitive Assessment: 350,000원
+- Advanced Brain & Cognitive Profiling: 550,000원
+
+**Private Brain PT** (90분 맞춤형 세션, 2시간 프라이빗 예약)
+
+| 구분 | 회당 | 총액 |
+|---|---|---|
+| Single Session | 250,000원 | 250,000원 |
+| 20 Sessions | 220,000원 | 4,400,000원 (60만원 절감, 12% 할인) |
+| 40 Sessions | 200,000원 | 8,000,000원 (200만원 절감, 20% 할인) |
+| Extended Session (상담·부모코칭 포함) | 290,000원 | 290,000원 |
+
+권장 패키지는 평가 결과 후 개인별로 안내합니다.
 
 ---
 

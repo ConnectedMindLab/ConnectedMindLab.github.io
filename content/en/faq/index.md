@@ -63,3 +63,36 @@ during the first few sessions, which typically resolves within 1–2 days.
 tVNS uses very low current levels and is virtually painless.
 Please inform us in advance if you have epilepsy, a cardiac pacemaker,
 or any other specific medical condition.
+
+---
+
+### Fees and Booking
+
+**Q. What are the fees?**
+
+**Assessment**
+
+| Program | Included | Fee |
+|---|---|---|
+| Initial Brain & Cognitive Assessment | QEEG · CAT · key questionnaires · interview · integrated report · results consultation · Brain PT plan | 350,000 KRW |
+| Advanced Brain & Cognitive Profiling | Initial + IQ test (WISC/WAIS) · executive function · selected emotional scales · integrated profiling | 550,000 KRW |
+
+**Private Brain PT** (90-min personalized session · 2-hr private booking)
+
+| Option | Per session | Total |
+|---|---|---|
+| Single Session | 250,000 KRW | 250,000 KRW |
+| 20 Sessions | 220,000 KRW | 4,400,000 KRW (save 600,000 KRW · 12% off) |
+| 40 Sessions | 200,000 KRW | 8,000,000 KRW (save 2,000,000 KRW · 20% off) |
+| Extended Session (consultation · parent coaching included) | 290,000 KRW | 290,000 KRW |
+
+Recommended package is advised individually following assessment results.
+
+---
+
+**Q. How can I make an appointment?**
+Inquiries and bookings are available by phone or KakaoTalk channel.
+Completing the online pre-visit questionnaire before your first visit
+helps the initial assessment run more efficiently.
+As only one client is scheduled per time slot, please contact us in advance
+to check availability for your preferred time.
