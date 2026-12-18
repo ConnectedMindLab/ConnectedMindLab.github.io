@@ -1,5 +1,5 @@
 ---
-title: "The People Closest to Us — Why Can't We Understand Each Other?"
+title: "The People Closest to Us: Why Can't We Understand Each Other?"
 date: 2026-12-17
 description: "The cognitive science of marital conflict and parent-adolescent tension: world models, internal working models, and the neuroscience of relational pain."
 categories: ["social-neuroscience"]
@@ -11,11 +11,11 @@ Brain PT Studio Daechi
 
 ---
 
-We share the same space and witness the same events, yet we live in different inner worlds. Siblings raised in the same household, couples who have spent years together, parents and adolescent children — we look at the same thing and see it differently. We respond not only to what the other person says or does, but to the history of experience and expectation we have built up around them. Add to that each person's physical tension and emotional state, and understanding each other's intentions becomes genuinely difficult. We say one thing; the other person hears something else entirely; feelings are hurt; arguments begin.
+We share the same space and witness the same events, yet we live in different inner worlds. Siblings raised in the same household, couples who have spent years together, parents and adolescent children: we look at the same thing and see it differently. We respond not only to what the other person says or does, but to the history of experience and expectation we have built up around them. Add to that each person's physical tension and emotional state, and understanding each other's intentions becomes genuinely difficult. We say one thing; the other person hears something else entirely; feelings are hurt; arguments begin.
 
-Understanding the people close to us — and the conflicts that arise between us — requires looking first at how human beings make sense of the world at all.
+Understanding the people close to us: and the conflicts that arise between us: requires looking first at how human beings make sense of the world at all.
 
-In 1943, the British psychologist Kenneth Craik proposed that humans carry an internal model of external reality, which they use to anticipate situations and guide behavior (Craik, 1943). Here I want to borrow the concept of a *world model* to understand this inner life. We navigate existence through that map — and the map contains not only knowledge acquired over a lifetime, but memory and emotion, expectations of others, and the bodily sensations accumulated through years of relationship.
+In 1943, the British psychologist Kenneth Craik proposed that humans carry an internal model of external reality, which they use to anticipate situations and guide behavior (Craik, 1943). Here I want to borrow the concept of a *world model* to understand this inner life. We navigate existence through that map: and the map contains not only knowledge acquired over a lifetime, but memory and emotion, expectations of others, and the bodily sensations accumulated through years of relationship.
 
 ## 01. How Is Our Map of Relationships Made?
 
@@ -37,11 +37,11 @@ We interpret external events through the internal model shaped by accumulated ex
 
 ## 02. Why Do the Words of the People We Love Hurt the Most?
 
-Watching someone get hurt — even when we ourselves are unharmed — can make us flinch, or leave us with something that feels almost like our own pain. Watching a chair leg snap is one thing; watching someone's leg break is entirely different. We respond similarly when we see an animal in pain.
+Watching someone get hurt: even when we ourselves are unharmed: can make us flinch, or leave us with something that feels almost like our own pain. Watching a chair leg snap is one thing; watching someone's leg break is entirely different. We respond similarly when we see an animal in pain.
 
-Neuroscience has investigated these responses to others' suffering. Singer and colleagues (2004) found that when people learned that someone they loved was experiencing pain, some of the same brain regions associated with the emotional dimension of pain — including parts of the anterior insula and the anterior cingulate cortex — were activated as when they themselves experienced pain directly. Franklin and colleagues (2013) reported overlapping neural responses when participants observed both humans and animals suffering.
+Neuroscience has investigated these responses to others' suffering. Singer and colleagues (2004) found that when people learned that someone they loved was experiencing pain, some of the same brain regions associated with the emotional dimension of pain: including parts of the anterior insula and the anterior cingulate cortex: were activated as when they themselves experienced pain directly. Franklin and colleagues (2013) reported overlapping neural responses when participants observed both humans and animals suffering.
 
-{{< figure src="figure02_brain_empathy.png" alt="Brain regions involved in pain empathy — the rostral ACC (rACC) and dorsal ACC (dACC) on the medial view, the anterior insula (AI) on the coronal section, and the temporoparietal junction (TPJ) on the right lateral view (Singer et al., 2004; Cheng et al., 2010; Meyer et al., 2013). Schematic anatomical locations of reported regions; not an fMRI activation map." caption="Figure 2. Brain regions involved in pain empathy" >}}
+{{< figure src="figure02_brain_empathy.png" alt="Brain regions involved in pain empathy: the rostral ACC (rACC) and dorsal ACC (dACC) on the medial view, the anterior insula (AI) on the coronal section, and the temporoparietal junction (TPJ) on the right lateral view (Singer et al., 2004; Cheng et al., 2010; Meyer et al., 2013). Schematic anatomical locations of reported regions; not an fMRI activation map." caption="Figure 2. Brain regions involved in pain empathy" >}}
 
 What is striking is that these neural responses also vary depending on the closeness of our relationship with the other person. Cheng and colleagues (2010) asked participants to imagine a loved one, a stranger, and themselves each experiencing pain, then compared the brain's responses. Imagining a loved one's pain was associated with greater activation in the anterior cingulate cortex and insula, and the degree to which neural representations of self and other overlapped differed with relational closeness. Meyer and colleagues (2013) reported that even in situations of social exclusion rather than physical pain, the brain responds differently to the suffering of a friend versus a stranger.
 
@@ -51,19 +51,19 @@ Taken together, this research suggests that we do not experience the people we l
 
 Being told "I'm disappointed in you" by a stranger and being told the same thing by a spouse delivers the same words but an entirely different experience. A colleague's cold response can be brushed off; a child's short, sharp remark can ache for the rest of the day.
 
-The reason conflict with the people closest to us is so hard is not simply that we expect more from them. It is that they have already become part of our inner world — and that relationship is woven into our sense of stability and our understanding of ourselves.
+The reason conflict with the people closest to us is so hard is not simply that we expect more from them. It is that they have already become part of our inner world: and that relationship is woven into our sense of stability and our understanding of ourselves.
 
 The person closest to us may be the one most capable of causing us pain, and at the same time the one most capable of helping us feel steady.
 
-What close relationships call for, then, is not indifference to each other, but the capacity for self-regulation: the ability to remain connected and warm while not having one's own emotional state entirely governed by the other person's. The ability to stay in relationship with someone we love, while still being able to distinguish their feelings and thoughts from our own — that, I believe, is one of the most important cognitive resources for sustaining a healthy relationship.
+What close relationships call for, then, is not indifference to each other, but the capacity for self-regulation: the ability to remain connected and warm while not having one's own emotional state entirely governed by the other person's. The ability to stay in relationship with someone we love, while still being able to distinguish their feelings and thoughts from our own: that, I believe, is one of the most important cognitive resources for sustaining a healthy relationship.
 
 ---
 
 **Further Reading**
 
-Misunderstandings between parents and adolescents often stem from the same mechanism — different internal models of the same event. If conversations with a teenager feel especially difficult, the article below explores why.
+Misunderstandings between parents and adolescents often stem from the same mechanism: different internal models of the same event. If conversations with a teenager feel especially difficult, the article below explores why.
 
-→ [My Teenager Gets Angry Every Time I Mention Studying — How Should We Talk? — The Adolescent Brain, Cognitive Attribution, and Parental Emotional Independence](/en/column/adolescent-conflict-and-parental-independence/)
+→ [My Teenager Gets Angry Every Time I Mention Studying: How Should We Talk?: The Adolescent Brain, Cognitive Attribution, and Parental Emotional Independence](/en/column/adolescent-conflict-and-parental-independence/)
 
 ---
 

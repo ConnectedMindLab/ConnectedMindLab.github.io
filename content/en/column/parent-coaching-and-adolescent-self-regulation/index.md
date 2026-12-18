@@ -17,21 +17,21 @@ Changing the relational environment a parent provides for their child, and build
 
 ## 01. Parents and Children Change Each Other's States
 
-Parent–child interaction does not operate only at the verbal or cognitive level. Non-verbal signals — tone of voice, facial expression, breathing, eye contact, pace of speech — can all influence the other person's physical and emotional state.
+Parent–child interaction does not operate only at the verbal or cognitive level. Non-verbal signals: tone of voice, facial expression, breathing, eye contact, pace of speech: can all influence the other person's physical and emotional state.
 
 When a child hasn't started studying, the parent grows anxious. That anxiety comes through as a pressing tone, the child tenses or responds defensively, and the child's reaction raises the parent's anxiety further. As this cycle repeats, both people lose track of what the conversation was originally about and find themselves reacting to each other's emotional reactions.
 
 Lougheed (2020) proposed understanding the parent–adolescent relationship as a temporal interpersonal emotion system: the moment-to-moment emotional interactions between two people accumulate over time into stable relationship patterns, and those patterns in turn shape future interactions.
 
-My own research area, interpersonal physiological synchrony (IPS), examines these interactions at the physiological level — heart rate and autonomic nervous system response. One interesting finding is that high physiological synchrony between two people does not necessarily signal a healthy relationship. Synchrony can emerge not only when people co-regulate toward calm, but also when their stress responses become interlocked (Davis et al., 2018).
+My own research area, interpersonal physiological synchrony (IPS), examines these interactions at the physiological level: heart rate and autonomic nervous system response. One interesting finding is that high physiological synchrony between two people does not necessarily signal a healthy relationship. Synchrony can emerge not only when people co-regulate toward calm, but also when their stress responses become interlocked (Davis et al., 2018).
 
-{{< figure src="figure01_emotional_dynamics.png" alt="Parent–adolescent emotional interaction — in an escalating conflict pattern, both parent and adolescent show emotional arousal rising together over time; in a stabilization and recovery pattern, one person's arousal rises and then both return to calm. Illustrative arousal trajectories; not measured physiological signals. Lougheed (2020); Davis et al. (2018)." caption="Figure 1. Parent–adolescent emotional interaction" >}}
+{{< figure src="figure01_emotional_dynamics.png" alt="Parent–adolescent emotional interaction: in an escalating conflict pattern, both parent and adolescent show emotional arousal rising together over time; in a stabilization and recovery pattern, one person's arousal rises and then both return to calm. Illustrative arousal trajectories; not measured physiological signals. Lougheed (2020); Davis et al. (2018)." caption="Figure 1. Parent–adolescent emotional interaction" >}}
 
 A healthy relationship is therefore less about the constant absence of conflict than about the capacity of both people, even as they experience different emotions, to regulate their own states and return to connection. What matters is not whether conflict occurs, but how both people are able to recover once it does.
 
 ## 02. What Does Parent Interaction Coaching Change?
 
-The goal of parent interaction coaching is not simply to get a parent to use a softer tone or to give in to their child's demands. It is also a process of helping parents notice how they are interpreting their child's behavior — and of developing the capacity to regulate the emotional reactions and behavioral responses that follow automatically from those interpretations.
+The goal of parent interaction coaching is not simply to get a parent to use a softer tone or to give in to their child's demands. It is also a process of helping parents notice how they are interpreting their child's behavior: and of developing the capacity to regulate the emotional reactions and behavioral responses that follow automatically from those interpretations.
 
 For example, when a child isn't starting the work they need to do, there are several possibilities worth considering:
 
@@ -43,11 +43,11 @@ For example, when a child isn't starting the work they need to do, there are sev
 
 The behavior looks the same on the surface, but the cognitive and emotional causes behind it may be quite different. If the causes differ, the parent's response should differ too.
 
-This is not about interpreting all behavior charitably. It is about developing the cognitive flexibility to hold multiple possibilities in mind and to revise one's judgment as new information arrives — a capacity parents also need.
+This is not about interpreting all behavior charitably. It is about developing the cognitive flexibility to hold multiple possibilities in mind and to revise one's judgment as new information arrives: a capacity parents also need.
 
 Respecting a child's autonomy is not the same as being permissive. Parents can provide necessary structure and rules while also carving out space for the child to make their own judgments and choices. A meta-analysis of parental autonomy support found that this parenting orientation was positively associated with children's autonomous learning motivation, psychological well-being, and academic achievement (Vasquez et al., 2016).
 
-A randomized controlled trial of *Tuning in to Teens* — an emotion coaching program for parents of adolescents — also reported improvements in parents' own emotion recognition and regulation and in how they responded to their child's emotions, and these changes were associated with reductions in children's internalizing problems (Kehoe et al., 2020).
+A randomized controlled trial of *Tuning in to Teens*: an emotion coaching program for parents of adolescents: also reported improvements in parents' own emotion recognition and regulation and in how they responded to their child's emotions, and these changes were associated with reductions in children's internalizing problems (Kehoe et al., 2020).
 
 Parent interaction coaching is not only about learning how to change your child. It is also a process of developing the capacity to regulate your own cognition, emotion, and behavior within the relationship.
 
@@ -61,9 +61,9 @@ A child who is intellectually sharp and thinks clearly under ordinary conditions
 
 A meta-analysis on the effects of acute stress confirmed that stress can impair working memory and cognitive flexibility (Shields et al., 2016).
 
-When I think about this, I find it helpful to distinguish between a child's cognitive capacity — the abilities they possess — their current neurophysiological and cognitive state, and the actual performance they produce in a given situation. Having the capacity is not the same as being able to express it. Expressing capacity can vary with current state.
+When I think about this, I find it helpful to distinguish between a child's cognitive capacity: the abilities they possess: their current neurophysiological and cognitive state, and the actual performance they produce in a given situation. Having the capacity is not the same as being able to express it. Expressing capacity can vary with current state.
 
-{{< figure src="figure02_capacity_state.png" alt="Capacity, state, and performance — a child's cognitive abilities (Capacity) and their current arousal, emotion, attention, and fatigue (State) together determine actual performance (Performance). The expression of capacity can vary with current state. Diamond (2013); Shields et al. (2016). Conceptual framework for cognitive performance; not an independently validated model." caption="Figure 2. Capacity, state, and performance" >}}
+{{< figure src="figure02_capacity_state.png" alt="Capacity, state, and performance: a child's cognitive abilities (Capacity) and their current arousal, emotion, attention, and fatigue (State) together determine actual performance (Performance). The expression of capacity can vary with current state. Diamond (2013); Shields et al. (2016). Conceptual framework for cognitive performance; not an independently validated model." caption="Figure 2. Capacity, state, and performance" >}}
 
 Understanding cognitive self-regulation in adolescents means looking at several abilities together:
 
@@ -90,13 +90,13 @@ A child who has come to expect that listening to a parent means being controlled
 
 As interactions that differ from established expectations accumulate, both people can gradually revise the relational expectations they hold about each other.
 
-{{< figure src="figure03_coaching_model.png" alt="Change through parent–adolescent interaction — parent interaction coaching (revising interpretations of behavior, parental emotion regulation, autonomy-supportive communication, fostering relational safety) and adolescent cognitive self-regulation (recognizing one's own state, regulating attention and arousal, cognitive flexibility, autonomous judgment and action) together create new experiences of interaction (opportunities to revise negative relational expectations, opportunities to strengthen trust and co-regulation). Conceptual model of complementary roles; not evidence of combined intervention efficacy. Kehoe et al. (2020); Pandey et al. (2018)." caption="Figure 3. Change through parent–adolescent interaction" >}}
+{{< figure src="figure03_coaching_model.png" alt="Change through parent–adolescent interaction: parent interaction coaching (revising interpretations of behavior, parental emotion regulation, autonomy-supportive communication, fostering relational safety) and adolescent cognitive self-regulation (recognizing one's own state, regulating attention and arousal, cognitive flexibility, autonomous judgment and action) together create new experiences of interaction (opportunities to revise negative relational expectations, opportunities to strengthen trust and co-regulation). Conceptual model of complementary roles; not evidence of combined intervention efficacy. Kehoe et al. (2020); Pandey et al. (2018)." caption="Figure 3. Change through parent–adolescent interaction" >}}
 
 Not every family needs both approaches. And whether combining parent coaching with adolescent cognitive training produces better outcomes than either alone is itself a question that requires separate research.
 
 Even so, attending to both a child's individual self-regulatory capacity and the relational environment they experience is, I believe, a meaningful way to understand human cognition and development.
 
-## 05. From Co-Regulation to Self-Regulation — Adolescence Is a Time of Growth for Parents Too
+## 05. From Co-Regulation to Self-Regulation: Adolescence Is a Time of Growth for Parents Too
 
 In early childhood, children regulate their state with the help of their parents. As they grow, they need to progressively understand and regulate their own states, and to take responsibility for their own judgments.
 
@@ -118,11 +118,11 @@ What we hope to raise is not a child who listens to their parents, but a child w
 
 To explore the cognitive and emotional mechanisms behind recurring adolescent conflict, the following article pairs well with this one.
 
-→ [My Teenager Gets Angry Every Time I Mention Studying — How Should We Talk? — Adolescent Brain Development, Cognitive Interpretation, and Parental Emotional Independence](/en/column/adolescent-conflict-and-parental-independence/)
+→ [My Teenager Gets Angry Every Time I Mention Studying: How Should We Talk?: Adolescent Brain Development, Cognitive Interpretation, and Parental Emotional Independence](/en/column/adolescent-conflict-and-parental-independence/)
 
 For a closer look at attention and self-regulation across six dimensions, see also:
 
-→ [My Child Can Watch YouTube for an Hour but Can't Read for Ten Minutes — Is This a Concentration Problem? — Six Dimensions of Attentional Control](/en/column/attention-and-self-regulation/)
+→ [My Child Can Watch YouTube for an Hour but Can't Read for Ten Minutes: Is This a Concentration Problem?: Six Dimensions of Attentional Control](/en/column/attention-and-self-regulation/)
 
 ---
 

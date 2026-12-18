@@ -1,5 +1,5 @@
 ---
-title: "DSM을 넘어서 — 인지모델로 정신병리를 이해하고 훈련한다"
+title: "DSM을 넘어서: 인지모델로 정신병리를 이해하고 훈련한다"
 date: 2026-07-02
 description: "DSM 진단 체계의 한계를 넘어 RDoC, 트랜스다이어그노스틱 접근, 인지모델을 통해 정신병리를 이해하고 개인 맞춤형 인지훈련을 설계하는 ConnectedMind의 임상 철학을 소개합니다."
 canonical: "https://connectedmindlab.github.io/ko/column/beyond-dsm/"
@@ -31,11 +31,11 @@ RDoC의 핵심 전제는 두 가지다. 첫째, 정신병리는 뇌와 행동 �
 
 RDoC는 다음 다섯 가지 도메인을 제안한다.
 
-- 부정 정서 시스템(Negative Valence Systems): 공포, 위협, 손실에 대한 반응 — 불안·외상 관련 병리의 핵심
-- 긍정 정서 시스템(Positive Valence Systems): 보상 추구, 동기, 쾌감 — 우울증과 무쾌감증의 기제
-- 인지 시스템(Cognitive Systems): 주의, 작업기억, 인지적 통제, 지각 — ADHD와 실행기능 장애의 핵심
-- 사회적 과정(Social Processes): 사회 인지, 타인 표상, 애착 — 자폐 스펙트럼의 기제
-- 각성 및 조절 시스템(Arousal/Regulatory Systems): 수면, 각성 수준, 자율신경 조절 — 거의 모든 정신병리의 공통 기반
+- 부정 정서 시스템(Negative Valence Systems): 공포, 위협, 손실에 대한 반응: 불안·외상 관련 병리의 핵심
+- 긍정 정서 시스템(Positive Valence Systems): 보상 추구, 동기, 쾌감: 우울증과 무쾌감증의 기제
+- 인지 시스템(Cognitive Systems): 주의, 작업기억, 인지적 통제, 지각: ADHD와 실행기능 장애의 핵심
+- 사회적 과정(Social Processes): 사회 인지, 타인 표상, 애착: 자폐 스펙트럼의 기제
+- 각성 및 조절 시스템(Arousal/Regulatory Systems): 수면, 각성 수준, 자율신경 조절: 거의 모든 정신병리의 공통 기반
 
 RDoC가 임상적으로 의미 있는 이유는, 동일한 기제 이상이 여러 진단에 걸쳐 나타날 수 있음을 명시적으로 인정하기 때문이다. 주의 조절의 결함은 ADHD에만 국한되지 않으며, 불안장애·우울장애·PTSD·조현병 스펙트럼에 걸쳐 공통으로 관찰된다.
 

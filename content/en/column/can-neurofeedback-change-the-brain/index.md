@@ -11,7 +11,7 @@ Brain PT Studio Daechi
 
 ---
 
-Neurofeedback and biofeedback are learning-based approaches in which a person observes their own neurophysiological state in real time — state that would otherwise be difficult to notice or track — and repeatedly practices regulating it through feedback. The scientific foundation rests on neuroplasticity: the idea that the brain's function and connectivity can change in response to experience. Yet measuring brainwaves and rewarding particular frequencies is not, by itself, sufficient to produce meaningful change. What is being learned, how that learning relates to the individual's cognitive profile, and whether change in the training room transfers to everyday life — all of these must be considered together.
+Neurofeedback and biofeedback are learning-based approaches in which a person observes their own neurophysiological state in real time: state that would otherwise be difficult to notice or track: and repeatedly practices regulating it through feedback. The scientific foundation rests on neuroplasticity: the idea that the brain's function and connectivity can change in response to experience. Yet measuring brainwaves and rewarding particular frequencies is not, by itself, sufficient to produce meaningful change. What is being learned, how that learning relates to the individual's cognitive profile, and whether change in the training room transfers to everyday life: all of these must be considered together.
 
 ## 01. How Can a Person Change?
 
@@ -31,15 +31,15 @@ For me, Hebbian learning was the theory that helped me understand where such cha
 
 ## 02. How Does the Connectivity of Neurons Make Us Who We Are?
 
-During my graduate years, just as people have favorite musicians or celebrities, I had someone I admired in that way — Professor Sebastian Seung.
+During my graduate years, just as people have favorite musicians or celebrities, I had someone I admired in that way: Professor Sebastian Seung.
 
 His research focused on the connectome. If the genome describes the totality of an organism's genetic information, the connectome is a concept aimed at describing the full structure of connections in the nervous system at a given spatial scale (Sporns et al., 2005). The title of Professor Seung's 2012 book captures the idea well:
 
 > Connectome: How the Brain's Wiring Makes Us Who We Are.
 
-What we remember, whom we are drawn to, why a particular situation makes us anxious or at ease — none of this can be explained by the existence of individual neurons alone. What matters is how neurons connect to one another, how they exchange information, and how they function as a network.
+What we remember, whom we are drawn to, why a particular situation makes us anxious or at ease: none of this can be explained by the existence of individual neurons alone. What matters is how neurons connect to one another, how they exchange information, and how they function as a network.
 
-{{< figure src="figure01_connectome.png" alt="A network of connected nodes representing neural connectivity — a conceptual illustration of the connectome, where nodes represent neuronal populations and edges represent neural pathways, with highlighted paths indicating stronger or more active connections." caption="Figure 1. Neural network connectivity and pathways" >}}
+{{< figure src="figure01_connectome.png" alt="A network of connected nodes representing neural connectivity: a conceptual illustration of the connectome, where nodes represent neuronal populations and edges represent neural pathways, with highlighted paths indicating stronger or more active connections." caption="Figure 1. Neural network connectivity and pathways" >}}
 
 If the patterns of connection between neurons and the way neural networks operate can change, might the way we experience the world change as well?
 
@@ -53,7 +53,7 @@ We cannot directly observe the state our own brain is in. We may believe we are 
 
 Neurofeedback measures some of this neurophysiological activity in real time and delivers that information back to the person in the form of sound or visual output.
 
-In EEG-based neurofeedback, the electrical signal recorded from the scalp is analyzed and feedback is provided when changes corresponding to a predefined target are detected. Standard EEG neurofeedback does not involve applying electrical stimulation to the brain through electrodes. This kind of learning forms a closed-loop structure (Sitaram et al., 2017) — a continuous cycle:
+In EEG-based neurofeedback, the electrical signal recorded from the scalp is analyzed and feedback is provided when changes corresponding to a predefined target are detected. Standard EEG neurofeedback does not involve applying electrical stimulation to the brain through electrodes. This kind of learning forms a closed-loop structure (Sitaram et al., 2017): a continuous cycle:
 
 - The person's neurophysiological state changes.
 - The changed signal is measured and analyzed.
@@ -65,7 +65,7 @@ What matters in this process is that the person can learn the relationship betwe
 
 This is similar to learning to ride a bicycle: we experience the relationship between the tilt of our body and our balance, and we gradually adjust our movements. We do not need to understand in advance which muscles to use and in what sequence.
 
-Neurofeedback may similarly involve not only conscious strategy but also implicit learning. Beyond Hebbian plasticity, principles such as operant conditioning and reinforcement learning are important for understanding how this learning unfolds. Contemporary neuroplasticity research is investigating how neuromodulatory signals related to reward and behavioral outcomes — not only the simultaneous activation of neurons — may contribute to changes in connection strength (Gerstner et al., 2018).
+Neurofeedback may similarly involve not only conscious strategy but also implicit learning. Beyond Hebbian plasticity, principles such as operant conditioning and reinforcement learning are important for understanding how this learning unfolds. Contemporary neuroplasticity research is investigating how neuromodulatory signals related to reward and behavioral outcomes: not only the simultaneous activation of neurons: may contribute to changes in connection strength (Gerstner et al., 2018).
 
 It should be noted, however, that observing a change in a particular brainwave frequency following neurofeedback does not immediately imply that new synapses have formed or that the connectome has been reorganized. Some experiments have reported that cortical excitability can change following brainwave regulation through neurofeedback (Ros et al., 2010), but such experimental findings and long-term improvements in everyday life must be interpreted as separate things.
 
@@ -73,13 +73,13 @@ It should be noted, however, that observing a change in a particular brainwave f
 
 **Further Reading**
 
-If the brain can change, what exactly should we be training? Before asking whether a child's attention is good or poor, it helps to understand the six distinct dimensions of attentional regulation — explored in the column below.
+If the brain can change, what exactly should we be training? Before asking whether a child's attention is good or poor, it helps to understand the six distinct dimensions of attentional regulation: explored in the column below.
 
-→ [My Child Can Watch YouTube for Hours but Can't Read for 10 Minutes — Is This an Attention Problem?](/en/column/attention-and-self-regulation/)
+→ [My Child Can Watch YouTube for Hours but Can't Read for 10 Minutes: Is This an Attention Problem?](/en/column/attention-and-self-regulation/)
 
-Self-regulation matters in relationships too. The article below examines why conflicts with adolescents repeat — and what the brain science behind it looks like.
+Self-regulation matters in relationships too. The article below examines why conflicts with adolescents repeat: and what the brain science behind it looks like.
 
-→ [My Teenager Gets Angry Every Time I Mention Studying — How Should We Talk? — The Adolescent Brain, Cognitive Attribution, and Parental Emotional Independence](/en/column/adolescent-conflict-and-parental-independence/)
+→ [My Teenager Gets Angry Every Time I Mention Studying: How Should We Talk?: The Adolescent Brain, Cognitive Attribution, and Parental Emotional Independence](/en/column/adolescent-conflict-and-parental-independence/)
 
 ---
 

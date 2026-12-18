@@ -1,5 +1,5 @@
 ---
-title: "Beyond the DSM — Understanding and Training Psychopathology Through a Cognitive Model"
+title: "Beyond the DSM: Understanding and Training Psychopathology Through a Cognitive Model"
 date: 2026-07-02
 description: "An introduction to ConnectedMind's clinical philosophy: moving beyond the DSM through RDoC, transdiagnostic frameworks, and cognitive models to design individualized cognitive training."
 canonical: "https://connectedmindlab.github.io/en/column/beyond-dsm/"
@@ -11,7 +11,7 @@ tags: ["Neurofeedback", "Cognitive Training", "DSM", "RDoC", "Psychopathology", 
 
 The current standard in mental health clinical practice is the DSM (Diagnostic and Statistical Manual of Mental Disorders). The DSM classifies mental disorders based on the type, frequency, and duration of symptoms, and it holds clear practical value for communication among clinicians and for research categorization.
 
-However, the DSM has structural limitations. The most fundamental problem is its categorical approach. The DSM draws a binary line — if a certain number of symptoms are present, the disorder is "present"; if not, it is "absent." Yet in actual clinical practice, psychopathology is distributed along a continuum. Difficulties in attentional regulation, vulnerability in emotional regulation, and cognitive rigidity all form a spectrum regardless of diagnostic status.
+However, the DSM has structural limitations. The most fundamental problem is its categorical approach. The DSM draws a binary line: if a certain number of symptoms are present, the disorder is "present"; if not, it is "absent." Yet in actual clinical practice, psychopathology is distributed along a continuum. Difficulties in attentional regulation, vulnerability in emotional regulation, and cognitive rigidity all form a spectrum regardless of diagnostic status.
 
 The second problem is comorbidity. Receiving a single diagnosis in clinical settings is the exception rather than the rule. Between 60 and 80 percent of children with ADHD receive one or more comorbid diagnoses (Pliszka, 2015), and the comorbidity rate between anxiety disorders and depressive disorders exceeds 50 percent. This suggests that DSM categories do not align with actual neurobiological boundaries.
 
@@ -27,11 +27,11 @@ RDoC rests on two core premises. First, psychopathology must be understood along
 
 RDoC proposes five domains:
 
-- Negative Valence Systems: responses to fear, threat, and loss — the core of anxiety and trauma-related pathology
-- Positive Valence Systems: reward seeking, motivation, and pleasure — the mechanisms underlying depression and anhedonia
-- Cognitive Systems: attention, working memory, cognitive control, and perception — the core of ADHD and executive function disorders
-- Social Processes: social cognition, representations of others, and attachment — the mechanisms underlying autism spectrum conditions
-- Arousal/Regulatory Systems: sleep, arousal levels, and autonomic regulation — the common substrate across nearly all psychopathology
+- Negative Valence Systems: responses to fear, threat, and loss: the core of anxiety and trauma-related pathology
+- Positive Valence Systems: reward seeking, motivation, and pleasure: the mechanisms underlying depression and anhedonia
+- Cognitive Systems: attention, working memory, cognitive control, and perception: the core of ADHD and executive function disorders
+- Social Processes: social cognition, representations of others, and attachment: the mechanisms underlying autism spectrum conditions
+- Arousal/Regulatory Systems: sleep, arousal levels, and autonomic regulation: the common substrate across nearly all psychopathology
 
 RDoC is clinically meaningful precisely because it explicitly acknowledges that the same mechanistic dysfunction can appear across multiple diagnoses. Deficits in attentional regulation are not unique to ADHD; they are commonly observed across anxiety disorders, depressive disorders, PTSD, and schizophrenia spectrum conditions.
 
@@ -49,7 +49,7 @@ Impaired Cognitive Flexibility: reduced capacity for attention set-shifting and 
 
 Attentional Bias: selective allocation of attention toward threat-relevant stimuli. Most prominent in anxiety disorders; in ADHD, maladaptive attentional capture by salient stimuli is observed.
 
-Emotion Regulation Capacity: the ability to recognize and modulate internal emotional states. The physiological foundation of this capacity lies in autonomic nervous system flexibility — particularly the capacity of the parasympathetic nervous system for inhibitory control, indexed by heart rate variability (HRV) as a measure of vagal tone.
+Emotion Regulation Capacity: the ability to recognize and modulate internal emotional states. The physiological foundation of this capacity lies in autonomic nervous system flexibility: particularly the capacity of the parasympathetic nervous system for inhibitory control, indexed by heart rate variability (HRV) as a measure of vagal tone.
 
 ---
 

@@ -1,5 +1,5 @@
 ---
-title: "My Teenager Gets Angry Every Time I Mention Studying — How Should We Talk?"
+title: "My Teenager Gets Angry Every Time I Mention Studying: How Should We Talk?"
 date: 2026-12-17
 description: "The adolescent brain, cognitive attribution, and parental emotional independence: understanding parent–adolescent conflict through cognitive science."
 categories: ["social-neuroscience"]
@@ -37,21 +37,21 @@ A question that a teacher can ask without stirring much emotion becomes charged 
 
 Smetana and Asquith (1994) showed that parents and adolescents hold different views about how far parental authority legitimately extends and which domains the child should be able to decide for themselves.
 
-Both parent and child may agree that studying needs to happen. But when to start, which subject to begin with, how much of a break to take first — these are areas where they may think very differently. For the parent it is a question of managing the child's learning; for the child it is a question of deciding what to do with their own time.
+Both parent and child may agree that studying needs to happen. But when to start, which subject to begin with, how much of a break to take first: these are areas where they may think very differently. For the parent it is a question of managing the child's learning; for the child it is a question of deciding what to do with their own time.
 
 Is the conflict, then, really about studying? Perhaps behind the topic of studying lies another question: who gets to make decisions about one's own life?
 
-Adolescent conflict is not necessarily a sign that the relationship is deteriorating. It may be a developmental conflict — part of the transition from a relationship in which the child depended on parental protection and guidance, to one in which the child's autonomy is recognized and respected. As the child grows, the parent's role needs to change too.
+Adolescent conflict is not necessarily a sign that the relationship is deteriorating. It may be a developmental conflict: part of the transition from a relationship in which the child depended on parental protection and guidance, to one in which the child's autonomy is recognized and respected. As the child grows, the parent's role needs to change too.
 
 ## 03. What Does the Relationship Between Two People Remember?
 
-In psychology, the process of inferring the cause or intention behind another person's behavior is called attribution. We do not simply respond to what someone does — we respond to the meaning we assign to it.
+In psychology, the process of inferring the cause or intention behind another person's behavior is called attribution. We do not simply respond to what someone does: we respond to the meaning we assign to it.
 
 A parent says to their child:
 
 "Don't you think it's time to stop resting and study?"
 
-The parent says this out of concern, but the child may interpret it as the parent not trusting them. Meanwhile, the child only wanted a brief rest — yet the parent may interpret the same situation as the child deliberately avoiding what needs to be done.
+The parent says this out of concern, but the child may interpret it as the parent not trusting them. Meanwhile, the child only wanted a brief rest: yet the parent may interpret the same situation as the child deliberately avoiding what needs to be done.
 
 Grace and colleagues (1993) reported that both mothers and adolescent children tended to interpret each other's negative behaviors as intentional and self-interested, and that this pattern of attribution was associated with conflict within the family. Heatherington and colleagues (2007) found that mothers' tendency to generalize negative interpretations of a specific negative behavior by their child more broadly was similarly associated with parent–adolescent conflict.
 
@@ -65,11 +65,11 @@ The cognitive psychologist Baldwin (1992) explained that people form relational 
 
 Imagine that conflict around studying has been repeating for years between a parent and child. The child may develop an expectation that whenever a parent brings up studying, it will end in criticism or control. The parent, in turn, may develop an expectation that if left to themselves, the child will not do what needs to be done.
 
-These relational expectations shape how each person interprets and responds emotionally — often before the actual conversation has had a chance to unfold.
+These relational expectations shape how each person interprets and responds emotionally: often before the actual conversation has had a chance to unfold.
 
 The moment the parent speaks, the child is already on the defensive. And the parent, seeing that defensiveness, feels their existing judgment has been confirmed. The parent's behavior reinforces the child's negative expectations; the child's behavior reinforces the parent's.
 
-{{< figure src="figure_attribution_cycle.png" alt="The parent-adolescent attribution cycle — Parental attribution (They won't do it on their own) → Parental behavior (Pressure and control) → Adolescent attribution (They don't trust me) → Adolescent emotion (Tension and defensiveness) → Adolescent behavior (Refusal and avoidance) → Parental emotion (Growing anxiety and frustration) → back to Parental attribution. Within existing relational expectations, negative expectations on both sides are reinforced. Grace et al. (1993); Lougheed (2020). Conceptual illustration integrating attribution and interaction research." caption="Figure 3. The parent-adolescent attribution cycle" >}}
+{{< figure src="figure_attribution_cycle.png" alt="The parent-adolescent attribution cycle: Parental attribution (They won't do it on their own) → Parental behavior (Pressure and control) → Adolescent attribution (They don't trust me) → Adolescent emotion (Tension and defensiveness) → Adolescent behavior (Refusal and avoidance) → Parental emotion (Growing anxiety and frustration) → back to Parental attribution. Within existing relational expectations, negative expectations on both sides are reinforced. Grace et al. (1993); Lougheed (2020). Conceptual illustration integrating attribution and interaction research." caption="Figure 3. The parent-adolescent attribution cycle" >}}
 
 As conflict repeats, both people respond not only to the other person's current behavior, but also to the expectations and interpretations they have built up about each other over time. The conversation happening now carries within it the weight of many past conversations and emotional experiences.
 
@@ -83,7 +83,7 @@ Humans do not live by logic alone. Cognition is shaped by the state of the body.
 
 Lisa Feldman Barrett proposed the theory of constructed emotion, suggesting that emotional experience is constructed from bodily sensations, prior experience, present context, and learned concepts (Barrett, 2017).
 
-An illuminating neuroimaging study with children and adolescents speaks directly to this. Lee and colleagues (2015) observed brain activity while children and adolescents listened to recordings of their own mothers making critical remarks. Activity increased in some regions associated with affective processing, while activity decreased in certain regions involved in cognitive control — including the dorsolateral prefrontal cortex — and in regions involved in social cognition, including the temporoparietal junction. This does not prove that children literally fail to understand their parents' intentions. It demonstrates that neural activity related to emotion processing, cognitive regulation, and perspective-taking can shift when parental criticism is heard.
+An illuminating neuroimaging study with children and adolescents speaks directly to this. Lee and colleagues (2015) observed brain activity while children and adolescents listened to recordings of their own mothers making critical remarks. Activity increased in some regions associated with affective processing, while activity decreased in certain regions involved in cognitive control: including the dorsolateral prefrontal cortex: and in regions involved in social cognition, including the temporoparietal junction. This does not prove that children literally fail to understand their parents' intentions. It demonstrates that neural activity related to emotion processing, cognitive regulation, and perspective-taking can shift when parental criticism is heard.
 
 {{< figure src="figure01_maternal_criticism.png" alt="Neural responses to maternal criticism compared with neutral remarks: increased activity in affective processing regions (lentiform nucleus / putamen, posterior insula) and decreased activity in cognitive control regions (dorsolateral prefrontal cortex, caudal anterior cingulate cortex) and social cognition regions (temporoparietal junction / inferior parietal lobule, posterior cingulate cortex / precuneus). Lee et al. (2015). Summary of reported activity changes; not an fMRI image or a measure of effect size." caption="Figure 1. Neural responses to maternal criticism in adolescents" >}}
 
@@ -105,15 +105,15 @@ Understanding parent–adolescent conflict therefore calls for attention not onl
 
 When a child's exam results are poor, the parent's whole day collapses. When the child doesn't study, the parent feels as though their own responsibilities have gone unfulfilled. When the child rejects the parent's view, the parent feels personally rejected. Worry that begins in love can, over time, make it difficult to distinguish the child's life from one's own.
 
-Wuyts and colleagues (2015) studied a model in which the social pressure to raise a successful child and a parent's tendency toward controlled motivation were associated with child-invested contingent self-esteem — tying one's own sense of worth to the child's achievement — which was in turn associated with achievement-oriented psychological control.
+Wuyts and colleagues (2015) studied a model in which the social pressure to raise a successful child and a parent's tendency toward controlled motivation were associated with child-invested contingent self-esteem: tying one's own sense of worth to the child's achievement: which was in turn associated with achievement-oriented psychological control.
 
 {{< figure src="figure03_parental_self_esteem.png" alt="Child-invested parental self-esteem: Social achievement pressure (expectations to promote achievement) and parental motivation (controlled causality orientation) lead to child-invested contingent self-esteem (linking one's self-worth to a child's achievement), which connects to achievement-oriented psychological control. Wuyts et al. (2015). Simplified representation of associations tested in the study; not proof of causation." caption="Figure 5. Child-invested parental self-esteem" >}}
 
-For parents raising children in high-expectation academic environments, this is worth reflecting on. Is the question "Am I checking whether my child is doing well?" — or is it "Am I checking so I can relieve my own anxiety by confirming my child is doing well?" The child's anxiety need not become the parent's anxiety. The child's failure does not constitute the parent's failure.
+For parents raising children in high-expectation academic environments, this is worth reflecting on. Is the question "Am I checking whether my child is doing well?": or is it "Am I checking so I can relieve my own anxiety by confirming my child is doing well?" The child's anxiety need not become the parent's anxiety. The child's failure does not constitute the parent's failure.
 
-The emotional independence I am describing for parents is not indifference, nor a surrender of parental responsibility. It is closer to the capacity to understand a child's feelings while maintaining one's own emotional stability — to see the child and oneself as two distinct people. How parents regulate their own emotions, and the emotional climate of the family, also significantly influence children's development of emotion regulation (Morris et al., 2007).
+The emotional independence I am describing for parents is not indifference, nor a surrender of parental responsibility. It is closer to the capacity to understand a child's feelings while maintaining one's own emotional stability: to see the child and oneself as two distinct people. How parents regulate their own emotions, and the emotional climate of the family, also significantly influence children's development of emotion regulation (Morris et al., 2007).
 
-This opens the door to a different approach in conversation. Before asking "When on earth are you going to study?", try asking what plans the child already has, and then — even if those plans differ from your own — listening to why. Providing necessary limits and boundaries while preserving space for the child to understand and choose; pausing the conversation when emotions have escalated and returning to it later. Longitudinal research with adolescents has shown that how parents communicate rules and limits is associated with whether adolescents internalize or resist them (Vansteenkiste et al., 2014).
+This opens the door to a different approach in conversation. Before asking "When on earth are you going to study?", try asking what plans the child already has, and then: even if those plans differ from your own: listening to why. Providing necessary limits and boundaries while preserving space for the child to understand and choose; pausing the conversation when emotions have escalated and returning to it later. Longitudinal research with adolescents has shown that how parents communicate rules and limits is associated with whether adolescents internalize or resist them (Vansteenkiste et al., 2014).
 
 Adolescence may not be only a time of growth for the child. It may also be a time for parents to look back at the patterns of an established relationship, to see their own lives anew, and to grow in a different way. The adolescent's independence is not simply a process of moving away from parents. It is a process in which parents too must distinguish themselves from their children, allowing two people with different inner lives to build a relationship in a new way.
 
@@ -121,17 +121,17 @@ Adolescence may not be only a time of growth for the child. It may also be a tim
 
 **Further Reading**
 
-The same question — why do people who care about each other so often fail to understand each other — is explored through social neuroscience in the article below.
+The same question: why do people who care about each other so often fail to understand each other: is explored through social neuroscience in the article below.
 
-→ [The People Closest to Us — Why Can't We Understand Each Other? — Relationship Conflict, the Brain, and the Science of Social Cognition](/en/column/why-cant-we-understand-each-other/)
+→ [The People Closest to Us: Why Can't We Understand Each Other?: Relationship Conflict, the Brain, and the Science of Social Cognition](/en/column/why-cant-we-understand-each-other/)
 
 If emotion regulation during conflict feels difficult, it may also be worth exploring how the capacity for self-regulation can be trained at the level of the brain.
 
-→ [Can Neurofeedback Really Change the Brain? — Hebbian Learning, the Connectome, and the Science of Self-Regulation Through Physiological Signals](/en/column/can-neurofeedback-change-the-brain/)
+→ [Can Neurofeedback Really Change the Brain?: Hebbian Learning, the Connectome, and the Science of Self-Regulation Through Physiological Signals](/en/column/can-neurofeedback-change-the-brain/)
 
 To explore why parent interaction coaching and adolescent cognitive self-regulation training are worth considering together, see the following article.
 
-→ [When Parents Change, Do Children Change Too? — Parent Interaction Coaching and Cognitive Self-Regulation Training for Adolescents](/en/column/parent-coaching-and-adolescent-self-regulation/)
+→ [When Parents Change, Do Children Change Too?: Parent Interaction Coaching and Cognitive Self-Regulation Training for Adolescents](/en/column/parent-coaching-and-adolescent-self-regulation/)
 
 ---
 
