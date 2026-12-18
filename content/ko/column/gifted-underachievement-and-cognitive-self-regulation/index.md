@@ -2,7 +2,7 @@
 title: "머리는 좋은데 왜 자신의 능력을 충분히 발휘하지 못할까요?"
 date: 2026-12-18
 description: "미성취 영재(Gifted Underachievement)와 인지적 자기조절, AI 시대의 수행 최적화: 지적 역량과 실제 수행 사이에 존재하는 것들을 살펴봅니다."
-categories: ["cognitive-development"]
+categories: ["development-giftedness"]
 tags: ["미성취영재", "영재교육", "인지적자기조절", "수행최적화", "뉴로피드백", "바이오피드백", "실행기능", "AI시대교육"]
 ---
 

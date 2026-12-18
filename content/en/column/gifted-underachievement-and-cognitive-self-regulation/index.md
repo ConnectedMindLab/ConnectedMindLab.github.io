@@ -2,7 +2,7 @@
 title: "Bright but Underperforming: Why Can't They Use What They Have?"
 date: 2026-12-18
 description: "Gifted underachievement, cognitive self-regulation, and performance optimization in the age of AI: what lies between intellectual capacity and actual performance."
-categories: ["cognitive-development"]
+categories: ["development-giftedness"]
 tags: ["gifted underachievement", "gifted education", "cognitive self-regulation", "performance optimization", "neurofeedback", "biofeedback", "executive functions", "AI education"]
 ---
 
