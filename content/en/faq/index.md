@@ -85,7 +85,7 @@ or any other specific medical condition.
 | 20 Sessions | 220,000 KRW |
 | 40 Sessions | 200,000 KRW |
 | Consultation · Parent Coaching (separate 1-hr session) | 80,000 KRW |
-| Package Consultation Add-on | +40,000 KRW |
+| Package + Consultation Add-on (1 hr extra) | +40,000 KRW |
 
 Training structure and recommended session count are designed based on each individual's cognitive strengths and difficulties, neurophysiological profile, and training goals.
 
