@@ -129,6 +129,10 @@ If emotion regulation during conflict feels difficult, it may also be worth expl
 
 → [Can Neurofeedback Really Change the Brain? — Hebbian Learning, the Connectome, and the Science of Self-Regulation Through Physiological Signals](/en/column/can-neurofeedback-change-the-brain/)
 
+To explore why parent interaction coaching and adolescent cognitive self-regulation training are worth considering together, see the following article.
+
+→ [When Parents Change, Do Children Change Too? — Parent Interaction Coaching and Cognitive Self-Regulation Training for Adolescents](/en/column/parent-coaching-and-adolescent-self-regulation/)
+
 ---
 
 ## References
