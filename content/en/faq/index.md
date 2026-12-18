@@ -82,11 +82,11 @@ or any other specific medical condition.
 | Option | Per session | Total |
 |---|---|---|
 | Single Session | 250,000 KRW | 250,000 KRW |
-| 20 Sessions | 220,000 KRW | 4,400,000 KRW (save 600,000 KRW · 12% off) |
-| 40 Sessions | 200,000 KRW | 8,000,000 KRW (save 2,000,000 KRW · 20% off) |
+| 20 Sessions | 220,000 KRW | 4,400,000 KRW |
+| 40 Sessions | 200,000 KRW | 8,000,000 KRW |
 | Extended Session (consultation · parent coaching included) | 290,000 KRW | 290,000 KRW |
 
-Recommended package is advised individually following assessment results.
+Training structure and recommended session count are designed based on each individual's cognitive strengths and difficulties, neurophysiological profile, and training goals.
 
 ---
 
