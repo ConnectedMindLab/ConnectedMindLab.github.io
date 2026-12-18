@@ -43,19 +43,39 @@ Is the conflict, then, really about studying? Perhaps behind the topic of studyi
 
 Adolescent conflict is not necessarily a sign that the relationship is deteriorating. It may be a developmental conflict — part of the transition from a relationship in which the child depended on parental protection and guidance, to one in which the child's autonomy is recognized and respected. As the child grows, the parent's role needs to change too.
 
-## 03. Why Do Parents and Adolescents Interpret the Same Situation So Differently?
+## 03. What Does the Relationship Between Two People Remember?
 
 In psychology, the process of inferring the cause or intention behind another person's behavior is called attribution. We do not simply respond to what someone does — we respond to the meaning we assign to it.
 
-Consider this: a parent says to their child, "Don't you think it's time to stop resting and study?" Both parent and child may feel their own behavior is reasonable, while interpreting the other person's behavior in a more negative light.
+A parent says to their child:
 
-Grace and colleagues (1993) reported that both mothers and adolescent children tended to interpret each other's negative behaviors as intentional, self-interested, and blameworthy, and that this pattern of attribution was associated with conflict within the family. Heatherington and colleagues (2007) found that mothers' tendency to generalize negative interpretations of their child's behavior more broadly was similarly associated with parent–adolescent conflict.
+"Don't you think it's time to stop resting and study?"
 
-There is a significant difference between "they are putting off studying today" and "they are just a lazy child." The first is a judgment about a current behavior; the second is a judgment about who the child is.
+The parent says this out of concern, but the child may interpret it as the parent not trusting them. Meanwhile, the child only wanted a brief rest — yet the parent may interpret the same situation as the child deliberately avoiding what needs to be done.
 
-The same process can happen on the child's side. "Mom is worried about my studying today" can gradually become "Mom is always trying to control me."
+Grace and colleagues (1993) reported that both mothers and adolescent children tended to interpret each other's negative behaviors as intentional and self-interested, and that this pattern of attribution was associated with conflict within the family. Heatherington and colleagues (2007) found that mothers' tendency to generalize negative interpretations of a specific negative behavior by their child more broadly was similarly associated with parent–adolescent conflict.
 
-As conflict repeats, both people respond more to the story they already hold about each other than to what is actually happening in the present moment. What matters is that this cognitive interpretation bias does not belong only to the child. Parents too read their child's behavior through the lens of their own anxieties, expectations, and past experiences. Before trying to change the child's behavior, it is worth examining what meaning one is assigning to that behavior.
+There is a significant difference between "they are putting off studying today" and "they are just a lazy child." The first is a judgment about a current behavior; the second is a judgment about who the child is as a person.
+
+Why do we interpret each other's behavior this way?
+
+Attribution is not built from scratch in each moment. It is shaped by experience accumulated through past interactions.
+
+The cognitive psychologist Baldwin (1992) explained that people form relational schemas through repeated interpersonal experience. A relational schema includes representations of the other person, representations of oneself within that relationship, and knowledge about the patterns of interaction that recur between the two people.
+
+Imagine that conflict around studying has been repeating for years between a parent and child. The child may develop an expectation that whenever a parent brings up studying, it will end in criticism or control. The parent, in turn, may develop an expectation that if left to themselves, the child will not do what needs to be done.
+
+These relational expectations shape how each person interprets and responds emotionally — often before the actual conversation has had a chance to unfold.
+
+The moment the parent speaks, the child is already on the defensive. And the parent, seeing that defensiveness, feels their existing judgment has been confirmed. The parent's behavior reinforces the child's negative expectations; the child's behavior reinforces the parent's.
+
+{{< figure src="figure_attribution_cycle.png" alt="The parent-adolescent attribution cycle — Parental attribution (They won't do it on their own) → Parental behavior (Pressure and control) → Adolescent attribution (They don't trust me) → Adolescent emotion (Tension and defensiveness) → Adolescent behavior (Refusal and avoidance) → Parental emotion (Growing anxiety and frustration) → back to Parental attribution. Within existing relational expectations, negative expectations on both sides are reinforced. Grace et al. (1993); Lougheed (2020). Conceptual illustration integrating attribution and interaction research." caption="Figure 3. The parent-adolescent attribution cycle" >}}
+
+As conflict repeats, both people respond not only to the other person's current behavior, but also to the expectations and interpretations they have built up about each other over time. The conversation happening now carries within it the weight of many past conversations and emotional experiences.
+
+What matters is that this cognitive interpretation bias does not belong only to the child. Parents too read their child's behavior through the lens of their own anxieties, expectations, and past experiences.
+
+Understanding parent–adolescent conflict therefore calls for looking not only at one person's character or willpower, but at the patterns of interaction the two people have built together over time. Before trying to change the other person's behavior, it is worth asking what meaning we are assigning to it in the first place.
 
 ## 04. Why Does Understanding Each Other Become So Hard When Emotions Escalate?
 
@@ -77,7 +97,7 @@ What is distinctive about close relationships is that we are not only senders an
 
 Lougheed (2020) described the parent–adolescent relationship as a temporal interpersonal emotion system. The two people's emotional responses do not arise independently; they shift through interaction, and the repeated experience of these patterns plays a role in shaping the long-term character of the relationship. A cycle can form: the parent's worry expresses itself as pressure, the child interprets pressure as control, and the child's refusal reinforces the parent's worry.
 
-{{< figure src="figure02_conflict_cycle.png" alt="How parent–adolescent conflict repeats: Adolescent words and actions (refusal or avoidance) → Parental attribution ('They will not do it on their own') → Parental emotion (worry and anxiety) → Parental words and actions (pressure and control) → Adolescent attribution ('They do not trust me') → Adolescent emotion (tension and defensive responses) → back to Adolescent words and actions. Grace et al. (1993); Lougheed (2020). Illustrative model integrating research on attribution and interpersonal emotion regulation." caption="Figure 2. How parent–adolescent conflict repeats" >}}
+{{< figure src="figure02_conflict_cycle.png" alt="How parent–adolescent conflict repeats: Adolescent words and actions (refusal or avoidance) → Parental attribution ('They will not do it on their own') → Parental emotion (worry and anxiety) → Parental words and actions (pressure and control) → Adolescent attribution ('They do not trust me') → Adolescent emotion (tension and defensive responses) → back to Adolescent words and actions. Grace et al. (1993); Lougheed (2020). Illustrative model integrating research on attribution and interpersonal emotion regulation." caption="Figure 4. How parent–adolescent conflict repeats" >}}
 
 Understanding parent–adolescent conflict therefore calls for attention not only to what is being said, but also to how each person's state is shifting through the other's words and actions.
 
@@ -87,7 +107,7 @@ When a child's exam results are poor, the parent's whole day collapses. When the
 
 Wuyts and colleagues (2015) studied a model in which the social pressure to raise a successful child and a parent's tendency toward controlled motivation were associated with child-invested contingent self-esteem — tying one's own sense of worth to the child's achievement — which was in turn associated with achievement-oriented psychological control.
 
-{{< figure src="figure03_parental_self_esteem.png" alt="Child-invested parental self-esteem: Social achievement pressure (expectations to promote achievement) and parental motivation (controlled causality orientation) lead to child-invested contingent self-esteem (linking one's self-worth to a child's achievement), which connects to achievement-oriented psychological control. Wuyts et al. (2015). Simplified representation of associations tested in the study; not proof of causation." caption="Figure 3. Child-invested parental self-esteem" >}}
+{{< figure src="figure03_parental_self_esteem.png" alt="Child-invested parental self-esteem: Social achievement pressure (expectations to promote achievement) and parental motivation (controlled causality orientation) lead to child-invested contingent self-esteem (linking one's self-worth to a child's achievement), which connects to achievement-oriented psychological control. Wuyts et al. (2015). Simplified representation of associations tested in the study; not proof of causation." caption="Figure 5. Child-invested parental self-esteem" >}}
 
 For parents raising children in high-expectation academic environments, this is worth reflecting on. Is the question "Am I checking whether my child is doing well?" — or is it "Am I checking so I can relieve my own anxiety by confirming my child is doing well?" The child's anxiety need not become the parent's anxiety. The child's failure does not constitute the parent's failure.
 
@@ -114,6 +134,8 @@ If emotion regulation during conflict feels difficult, it may also be worth expl
 ## References
 
 <div style="font-size:0.85em; line-height:1.7;">
+
+Baldwin, M. W. (1992). Relational schemas and the processing of social information. *Psychological Bulletin, 112*(3), 461–484. https://doi.org/10.1037/0033-2909.112.3.461
 
 Barrett, L. F. (2017). The theory of constructed emotion: An active inference account of interoception and categorization. *Social Cognitive and Affective Neuroscience, 12*(1), 1–23. https://doi.org/10.1093/scan/nsw154
 
