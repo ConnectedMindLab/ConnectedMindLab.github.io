@@ -75,7 +75,7 @@ or any other specific medical condition.
 | Program | Included | Fee |
 |---|---|---|
 | Initial Brain & Cognitive Assessment | QEEG · CAT · key questionnaires · interview · integrated report · results consultation · Brain PT plan | 350,000 KRW |
-| Advanced Brain & Cognitive Profiling | Initial + IQ test (WISC/WAIS) · executive function · selected emotional scales · integrated profiling | 550,000 KRW |
+| Advanced Brain & Cognitive Profiling | Initial + IQ test (WISC/WAIS) · executive function · behavioral and emotional scales · integrated profiling | 550,000 KRW |
 
 **Private Brain PT** (90-min personalized session · 2-hr private booking)
 

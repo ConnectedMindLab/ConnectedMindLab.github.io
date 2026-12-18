@@ -59,7 +59,7 @@ Initial Assessment에 지능검사(WISC/WAIS)와 실행기능 평가가 추가�
 **Initial Assessment 구성 전체 포함 +**
 - 지능검사 (K-WISC-V / K-WAIS)
 - 실행기능검사 (Stroop, Trail Making 등 필요 시)
-- 필요한 정서척도
+- 정서행동척도
 
 **진행 방식 — 연령에 따라 다름**
 - 중·고등학생 이상: 2회 방문 (검사+지능검사 3시간 / 결과상담 60분)

@@ -72,7 +72,7 @@ sections:
         | 프로그램 | 구성 | 비용 |
         |---------|------|:----:|
         | Initial Brain & Cognitive Assessment | QEEG · CAT · 핵심 설문 · 면담 · 통합 해석 · 결과상담 · Brain PT 계획 | 350,000원 |
-        | Advanced Brain & Cognitive Profiling | Initial + 지능검사(WISC/WAIS) · 실행기능검사 · 필요한 정서척도 · 통합 프로파일링 | 550,000원 |
+        | Advanced Brain & Cognitive Profiling | Initial + 지능검사(WISC/WAIS) · 실행기능검사 · 정서행동척도 · 통합 프로파일링 | 550,000원 |
 
         **Private Brain PT** (90분 맞춤형 세션, 2시간 프라이빗 예약)
 
