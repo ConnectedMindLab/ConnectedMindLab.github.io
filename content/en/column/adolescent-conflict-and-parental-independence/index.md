@@ -21,19 +21,43 @@ This change is sometimes attributed solely to the immaturity of the prefrontal c
 
 Crone and Dahl (2012) described adolescence as a period of changing social-affective engagement and goal flexibility. The evaluations of others and social relationships take on greater importance, and adolescents increasingly adjust their motivations and goals to fit new environments.
 
-## 02. Even When the Words Are Right, Why Does Hearing Them from a Parent Trigger Anger?
+## 02. Why Will They Listen to Anyone Else but Get Angry When I Say the Same Thing?
 
-"Have you finished your studying today?"
+"They listen perfectly well when the tutor says it. But when I say the exact same thing, they get angry straight away."
 
-A question that friends or teachers can ask without stirring much emotion becomes charged when a parent says the same thing. The parent intends only to help the child remember what needs to be done; the child may receive it as surveillance or control.
+"Everyone tells me how polite and well-behaved they are outside. I just can't understand why they act so differently at home."
 
-Smetana and Asquith (1994) found that parents and adolescents hold different views about how far parental authority legitimately extends. Adolescents tend to claim a larger personal domain — areas they consider theirs to decide — than parents do. What parents still regard as guidance and management, children are coming to experience as theirs to determine.
+If you have an adolescent child, you have probably experienced something like this.
+
+In early childhood, the parent's role was to plan the child's daily life, assess what was safe, and guide necessary behavior. As adolescence arrives, the child increasingly wants to become the one who judges and decides things in their own life. What the parent still experiences as a domain of responsibility and care, the child is coming to experience as a domain of personal decision-making.
+
+"Have you finished everything you need to do today?"
+
+A question that a teacher can ask without stirring much emotion becomes charged when a parent says the same thing. The parent intends only to help the child remember what needs to be done; the child may receive it as surveillance or control. The same words carry different meaning depending on the relationship in which they are spoken.
+
+Smetana and Asquith (1994) showed that parents and adolescents hold different views about how far parental authority legitimately extends and which domains the child should be able to decide for themselves.
+
+Both parent and child may agree that studying needs to happen. But when to start, which subject to begin with, how much of a break to take first — these are areas where they may think very differently. For the parent it is a question of managing the child's learning; for the child it is a question of deciding what to do with their own time.
 
 Is the conflict, then, really about studying? Perhaps behind the topic of studying lies another question: who gets to make decisions about one's own life?
 
-Parent–child relationships carry accumulated expectations and interpretations built up over years. Grace and colleagues (1993) reported that both mothers and adolescent children tended to interpret each other's negative behaviors as intentional and self-interested, and this attribution pattern was associated with relational conflict. What matters is that cognitive interpretation biases are not confined to the child. Parents too interpret their children's behavior through the lens of their own anxieties, expectations, and past experiences. Before trying to change the child's behavior, it is worth examining what meaning one is assigning to that behavior.
+Adolescent conflict is not necessarily a sign that the relationship is deteriorating. It may be a developmental conflict — part of the transition from a relationship in which the child depended on parental protection and guidance, to one in which the child's autonomy is recognized and respected. As the child grows, the parent's role needs to change too.
 
-## 03. Why Does Understanding Each Other Become So Hard When Emotions Escalate?
+## 03. Why Do Parents and Adolescents Interpret the Same Situation So Differently?
+
+In psychology, the process of inferring the cause or intention behind another person's behavior is called attribution. We do not simply respond to what someone does — we respond to the meaning we assign to it.
+
+Consider this: a parent says to their child, "Don't you think it's time to stop resting and study?" Both parent and child may feel their own behavior is reasonable, while interpreting the other person's behavior in a more negative light.
+
+Grace and colleagues (1993) reported that both mothers and adolescent children tended to interpret each other's negative behaviors as intentional, self-interested, and blameworthy, and that this pattern of attribution was associated with conflict within the family. Heatherington and colleagues (2007) found that mothers' tendency to generalize negative interpretations of their child's behavior more broadly was similarly associated with parent–adolescent conflict.
+
+There is a significant difference between "they are putting off studying today" and "they are just a lazy child." The first is a judgment about a current behavior; the second is a judgment about who the child is.
+
+The same process can happen on the child's side. "Mom is worried about my studying today" can gradually become "Mom is always trying to control me."
+
+As conflict repeats, both people respond more to the story they already hold about each other than to what is actually happening in the present moment. What matters is that this cognitive interpretation bias does not belong only to the child. Parents too read their child's behavior through the lens of their own anxieties, expectations, and past experiences. Before trying to change the child's behavior, it is worth examining what meaning one is assigning to that behavior.
+
+## 04. Why Does Understanding Each Other Become So Hard When Emotions Escalate?
 
 Humans do not live by logic alone. Cognition is shaped by the state of the body. When physiological arousal rises and emotional threat is felt, the same words can land very differently.
 
@@ -47,7 +71,7 @@ Accordingly, the cognitive processes needed to understand another person can the
 
 Presenting more logical arguments and more evidence during a heated moment does not guarantee better communication. Sometimes, before changing the content of the explanation, the emotional state in which the conversation is taking place must first be addressed.
 
-## 04. Parents and Children Regulate Each Other's States
+## 05. Parents and Children Regulate Each Other's States
 
 What is distinctive about close relationships is that we are not only senders and receivers of information, but also influences on each other's physical and emotional states. A parent's anxiety shows in tone of voice and expression; the child senses this and grows tense. The child's defensive response, in turn, heightens the parent's anxiety.
 
@@ -57,7 +81,7 @@ Lougheed (2020) described the parent–adolescent relationship as a temporal int
 
 Understanding parent–adolescent conflict therefore calls for attention not only to what is being said, but also to how each person's state is shifting through the other's words and actions.
 
-## 05. Adolescence Calls for Parental Emotional Independence Too
+## 06. Adolescence Calls for Parental Emotional Independence Too
 
 When a child's exam results are poor, the parent's whole day collapses. When the child doesn't study, the parent feels as though their own responsibilities have gone unfulfilled. When the child rejects the parent's view, the parent feels personally rejected. Worry that begins in love can, over time, make it difficult to distinguish the child's life from one's own.
 
@@ -96,6 +120,8 @@ Barrett, L. F. (2017). The theory of constructed emotion: An active inference ac
 Crone, E. A., & Dahl, R. E. (2012). Understanding adolescence as a period of social–affective engagement and goal flexibility. *Nature Reviews Neuroscience, 13*(9), 636–650. https://doi.org/10.1038/nrn3313
 
 Grace, N. C., Kelley, M. L., & McCain, A. P. (1993). Attribution processes in mother-adolescent conflict. *Journal of Abnormal Child Psychology, 21*(2), 199–211. https://doi.org/10.1007/BF00911316
+
+Heatherington, L., Tolejko, N., McDonald, M., & Funk, J. (2007). Now why'd he do that? The nature and correlates of mothers' attributions about negative teen behavior. *Journal of Family Psychology, 21*(2), 315–319. https://doi.org/10.1037/0893-3200.21.2.315
 
 Lee, K. H., Siegle, G. J., Dahl, R. E., Hooley, J. M., & Silk, J. S. (2015). Neural responses to maternal criticism in healthy youth. *Social Cognitive and Affective Neuroscience, 10*(7), 902–912. https://doi.org/10.1093/scan/nsu133
 
