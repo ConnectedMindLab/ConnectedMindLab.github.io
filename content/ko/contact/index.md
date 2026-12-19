@@ -25,7 +25,7 @@ connectedmind@naver.com
 {{< rawhtml >}}
 <div style="width:100%; margin: 20px 0;">
 <iframe
-  src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3164.8!2d126.9194!3d37.4944!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x357ca2b7a5c7a6e7%3A0x0!2z67aA656067iM7Ja07YOA7ZGMIO2MjOyEuO2KuA!5e0!3m2!1sko!2skr!4v1234567890"
+  src="https://maps.google.com/maps?q=서울+강남구+삼성로72길+3+정현빌딩&output=embed&hl=ko&z=16"
   width="100%"
   height="400"
   style="border:0; border-radius:8px;"
@@ -35,6 +35,8 @@ connectedmind@naver.com
 </div>
 {{< /rawhtml >}}
 
-서울특별시 동작구 보라매로5가길 16
-보라매 아카데미타워 6층 608호
+서울 강남구 삼성로72길 3 정현빌딩 6층
+
+- 지하철 3호선 **대치역** 하차 도보 약 5분
+- 지하철 2호선 **선릉역** 하차 도보 약 10분
 
