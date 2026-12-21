@@ -25,7 +25,7 @@ connectedmind@naver.com
 {{< rawhtml >}}
 <div style="width:100%; margin: 20px 0;">
 <iframe
-  src="https://maps.google.com/maps?q=서울특별시+강남구+대치동+961-15&t=m&z=17&output=embed&hl=ko"
+  src="https://maps.google.com/maps?q=37.4950,127.0632&t=m&z=17&output=embed&hl=ko"
   width="100%"
   height="400"
   style="border:0; border-radius:8px;"

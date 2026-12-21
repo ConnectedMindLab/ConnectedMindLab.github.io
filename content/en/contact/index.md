@@ -27,7 +27,7 @@ connectedmind@naver.com
 {{< rawhtml >}}
 <div style="width:100%; margin: 20px 0;">
 <iframe
-  src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3164.8!2d126.9194!3d37.4944!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x357ca2b7a5c7a6e7%3A0x0!2z67aA656067iM7Ja07YOA7ZGMIO2MjOyEuO2KuA!5e0!3m2!1sen!2skr!4v1234567890"
+  src="https://maps.google.com/maps?q=37.4950,127.0632&t=m&z=17&output=embed&hl=en"
   width="100%"
   height="400"
   style="border:0; border-radius:8px;"
@@ -37,6 +37,5 @@ connectedmind@naver.com
 </div>
 {{< /rawhtml >}}
 
-6F, Room 608, Boramae Academy Tower
-16 Boramae-ro 5ga-gil, Dongjak-gu, Seoul
+6F, Jeonghyeon Building, 3 Samseong-ro 72-gil, Gangnam-gu, Seoul
 
