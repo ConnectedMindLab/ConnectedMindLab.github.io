@@ -27,7 +27,7 @@ connectedmind@naver.com
 {{< rawhtml >}}
 <div style="width:100%; margin: 20px 0;">
 <iframe
-  src="https://maps.google.com/maps?q=37.5020,127.0570&t=m&z=17&output=embed&hl=en"
+  src="https://maps.google.com/maps?q=37.5025,127.0612&t=m&z=17&output=embed&hl=en"
   width="100%"
   height="400"
   style="border:0; border-radius:8px;"
