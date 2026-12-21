@@ -71,7 +71,6 @@ ConnectedMind는 "버티는 사람을 더 버티게 만드는 것"보다 잘 회
 
 ---
 
-ConnectedMind Brain PT Studio  
-서울 강남구 대치동 · 1:1 Private Brain PT
+{{< rawhtml >}}<p style="font-size:11px;color:#999;text-align:right;line-height:1.8;margin-top:2em;">ConnectedMind Brain PT Studio<br>서울 강남구 대치동 · 1:1 Private Brain PT</p>{{< /rawhtml >}}
 
 {{< rawhtml >}}<p style="font-size:11px;color:#999;text-align:right;line-height:1.6;margin-top:2em;">본 프로그램은 의료적 진단이나 치료를 대신하지 않습니다.</p>{{< /rawhtml >}}

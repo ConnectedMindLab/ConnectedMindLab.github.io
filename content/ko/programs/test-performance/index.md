@@ -77,5 +77,4 @@ date: 2026-10-28
 
 ---
 
-ConnectedMind Brain PT Studio  
-서울 강남구 대치동 · 1:1 Private Brain PT
+{{< rawhtml >}}<p style="font-size:11px;color:#999;text-align:right;line-height:1.8;margin-top:2em;">ConnectedMind Brain PT Studio<br>서울 강남구 대치동 · 1:1 Private Brain PT</p>{{< /rawhtml >}}

@@ -113,5 +113,4 @@ Initial Assessment에 지능검사(WISC/WAIS)와 실행기능 평가가 추가�
 평가 예약은 전화 또는 카카오채널로 문의해 주세요.
 첫 방문 전 온라인 사전 설문을 작성하시면 평가가 더 효율적으로 진행됩니다.
 
-ConnectedMind Brain PT Studio  
-서울 강남구 대치동 · 1:1 Private Brain PT
+{{< rawhtml >}}<p style="font-size:11px;color:#999;text-align:right;line-height:1.8;margin-top:2em;">ConnectedMind Brain PT Studio<br>서울 강남구 대치동 · 1:1 Private Brain PT</p>{{< /rawhtml >}}
