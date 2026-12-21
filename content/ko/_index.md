@@ -62,6 +62,48 @@ sections:
 
   - block: markdown
     content:
+      title: 어떤 고민으로 오시나요?
+      text: |
+        **"우리 아이, 열심히는 하는데 집중이 너무 안 돼요"**
+
+        공부를 하려고 앉아도 금방 딴 생각이 나고, 학습 효율이 나이에 비해 낮다고 느껴진다면.
+
+        → [Performance Brain PT](/ko/programs/performance/)
+
+        ---
+
+        **"시험만 보면 실수가 많고, 평소보다 훨씬 못 봐요"**
+
+        평소엔 잘 아는데 시험 당일에 머릿속이 하얘지거나, 수행이 크게 기복이 있다면.
+
+        → [시험수행 Brain PT](/ko/programs/test-performance/)
+
+        ---
+
+        **"저 자신이 너무 지쳐 있어요. 집중이 안 되고 수면도 망가졌어요"**
+
+        업무에 치여 번아웃이 오거나, 과각성 상태로 쉬어도 회복이 안 된다면.
+
+        → [Regulation & Recovery Brain PT](/ko/programs/regulation/)
+
+        ---
+
+        **"아이가 감정 조절이 너무 힘들고, 발달이 걱정돼요"**
+
+        정서적으로 과민하거나 행동 조절이 어렵고, 발달 전반이 걱정된다면.
+
+        → [발달·자기조절 Brain PT](/ko/programs/development/)
+
+        ---
+
+        어떤 프로그램이 맞는지 모르겠다면, 먼저 상담으로 연결해 드립니다.
+
+        → [상담 신청하기](/ko/contact/)
+    design:
+      columns: '1'
+
+  - block: markdown
+    content:
       title: 평가 프로그램
       text: |
         ConnectedMind의 평가는 진단명을 붙이기 위한 검사가 아닙니다.
