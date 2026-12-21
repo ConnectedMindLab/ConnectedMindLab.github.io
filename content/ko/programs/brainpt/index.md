@@ -103,4 +103,4 @@ ConnectedMind의 Brain PT는 정해진 장비를 반복하는 프로그램이 �
 
 ---
 
-*본 프로그램은 의료적 진단이나 치료를 대신하지 않으며, 필요한 경우 의료기관의 평가 및 진료를 권할 수 있습니다.*
+{{< rawhtml >}}<p style="font-size:11px;color:#999;text-align:right;line-height:1.6;margin-top:2em;">본 프로그램은 의료적 진단이나 치료를 대신하지 않으며,<br>필요한 경우 의료기관의 평가 및 진료를 권할 수 있습니다.</p>{{< /rawhtml >}}

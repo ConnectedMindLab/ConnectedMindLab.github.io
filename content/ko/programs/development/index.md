@@ -78,4 +78,4 @@ ConnectedMind의 강점은 집중력 프로그램과 정서 지원을 별개로 
 ConnectedMind Brain PT Studio  
 서울 강남구 대치동 · 1:1 Private Brain PT
 
-*본 프로그램은 의료적 진단이나 치료를 대신하지 않습니다. 임상적 위험도가 높은 증상(자해·자살 사고, 심한 우울·불안, 정신병적 증상 등)이 의심되면 정신건강의학과 등 의료기관 평가를 우선 권합니다.*
+{{< rawhtml >}}<p style="font-size:11px;color:#999;text-align:right;line-height:1.6;margin-top:2em;">본 프로그램은 의료적 진단이나 치료를 대신하지 않습니다.<br>임상적 위험도가 높은 증상(자해·자살 사고, 심한 우울·불안, 정신병적 증상 등)이 의심되면<br>정신건강의학과 등 의료기관 평가를 우선 권합니다.</p>{{< /rawhtml >}}
