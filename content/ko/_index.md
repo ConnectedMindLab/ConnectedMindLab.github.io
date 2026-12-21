@@ -69,24 +69,18 @@ sections:
 
         평가 목적과 연령에 따라 필요한 검사를 선별하여 구성합니다. 모든 검사를 일괄적으로 시행하지 않습니다.
 
-        | 프로그램 | 구성 | 비용 |
-        |---------|------|:----:|
-        | Initial Brain & Cognitive Assessment | QEEG · CAT · 핵심 설문 · 면담 · 통합 해석 · 결과상담 · Brain PT 계획 | 350,000원 |
-        | Advanced Brain & Cognitive Profiling | Initial + 지능검사(WISC/WAIS) · 실행기능검사 · 정서행동척도 · 통합 프로파일링 | 550,000원 |
+        | 프로그램 | 구성 |
+        |---------|------|
+        | Initial Brain & Cognitive Assessment | QEEG · CAT · 핵심 설문 · 면담 · 통합 해석 · 결과상담 · Brain PT 계획 |
+        | Advanced Brain & Cognitive Profiling | Initial + 지능검사(WISC/WAIS) · 실행기능검사 · 정서행동척도 · 통합 프로파일링 |
 
         **Private Brain PT** (90분 맞춤형 세션, 2시간 프라이빗 예약)
 
-        | 구분 | 회당 |
-        |---|---|
-        | Single Session | 250,000원 |
-        | 20 Sessions | 220,000원 |
-        | 40 Sessions | 200,000원 |
-        | 상담·부모코칭 (별도 1시간 세션) | 80,000원 |
-        | 패키지 + 상담 추가 (별도 1시간 추가) | +40,000원 |
-
         훈련의 구성과 권장 횟수는 개인의 인지적 강점과 어려움, 신경생리적 특성, 훈련 목표를 종합적으로 고려하여 설계합니다.
 
-        → [평가 상세 안내 보기](/ko/assessment/fullbattery/)
+        비용은 초기 상담 후 개별 안내됩니다.
+
+        → [평가 상세 안내 보기](/ko/assessment/fullbattery/)　→ [상담 신청하기](/ko/contact/)
     design:
       columns: '1'
 

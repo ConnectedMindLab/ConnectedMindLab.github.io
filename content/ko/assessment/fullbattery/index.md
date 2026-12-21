@@ -31,7 +31,7 @@ QEEG + CAT + 인지검사 + 면담을 연결하여 이 질문들에 통합적으
 
 ## 평가 단계
 
-### Initial Brain & Cognitive Assessment — 350,000원
+### Initial Brain & Cognitive Assessment
 
 Brain PT를 시작하기 위한 기본 평가입니다. 현재 뇌·주의·자기조절 상태를 파악하고, Brain PT가 적절한지 판단합니다.
 
@@ -50,7 +50,7 @@ Brain PT를 시작하기 위한 기본 평가입니다. 현재 뇌·주의·자�
 
 ---
 
-### Advanced Brain & Cognitive Profiling — 550,000원
+### Advanced Brain & Cognitive Profiling
 
 Initial Assessment에 지능검사(WISC/WAIS)와 실행기능 평가가 추가됩니다.
 
@@ -88,7 +88,7 @@ Initial Assessment에 지능검사(WISC/WAIS)와 실행기능 평가가 추가�
 
 **처음부터 비싼 검사를 해야 하나요?**
 
-아닙니다. Initial Assessment(35만 원)로 시작해서 Brain PT가 필요한지부터 판단합니다. 지능검사나 더 깊은 인지 프로파일링이 필요한 경우에만 Advanced Profiling을 권장합니다.
+아닙니다. Initial Assessment로 시작해서 Brain PT가 필요한지부터 판단합니다. 지능검사나 더 깊은 인지 프로파일링이 필요한 경우에만 Advanced Profiling을 권장합니다.
 
 **검사 결과를 받고 끝인가요?**
 
