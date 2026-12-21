@@ -25,12 +25,13 @@ connectedmind@naver.com
 {{< rawhtml >}}
 <div style="width:100%; margin: 20px 0;">
 <iframe
-  src="https://maps.google.com/maps?q=37.5025,127.0612&t=m&z=17&output=embed&hl=ko"
+  src="https://www.google.com/maps/embed?pb=!1m5!3m3!1m2!1s0x357ca41650494e0d%3A0x9c4752040f1c5f4a!2z7ISc7Jq47Yq567OE7IucIOqwleuCqOq1rCDsgrzshLHroZw3Muq4uCAz!5e0!3m2!1sko!2skr!4v1797829420691!5m2!1sko!2skr"
   width="100%"
   height="400"
   style="border:0; border-radius:8px;"
   allowfullscreen=""
-  loading="lazy">
+  loading="lazy"
+  referrerpolicy="strict-origin-when-cross-origin">
 </iframe>
 </div>
 {{< /rawhtml >}}
