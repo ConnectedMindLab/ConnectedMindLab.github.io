@@ -78,6 +78,20 @@ ConnectedMind는 이러한 차이를 구분한 뒤 개인별 훈련 방향을 �
 
 ---
 
+## 실제 훈련 후기
+
+{{< rawhtml >}}
+<div style="background:#f7f4f0; border-left:3px solid #8b7355; border-radius:6px; padding:1.2em 1.5em; margin:1.5em 0;">
+  <p style="margin:0 0 0.5em; font-size:0.85em; color:#8b7355; font-weight:600;">40대 여성 · 40회 종결</p>
+  <p style="margin:0 0 0.8em; font-size:0.95em; line-height:1.7; color:#555; font-style:italic;">"평소 생활하는 데 있어서 제 자신의 의지와 다르게 결과적으로 다르게 행동을 하는 불편함을 해결하고 싶었습니다. 병원에 갈 일은 아닌 것 같고 또 심리적인 문제만은 아닌 것 같아서 방법을 찾다가 인지라는 단어를 검색어로 알게 된 곳입니다."</p>
+  <p style="margin:0 0 0.8em; font-size:0.95em; line-height:1.7;">자주 긴장하고 초조함을 느끼며 집중을 시작하는 데에 많은 에너지를 쏟아야 했습니다. 주 2회 훈련으로 20회가 끝날 무렵부터 변화를 느끼기 시작했습니다. 집중 시작이 덜 힘들어졌고, 바이오피드백에서 익힌 호흡이 일상에서도 자연스러워졌으며, 뉴로피드백 훈련도 편안해졌습니다.</p>
+  <p style="margin:0 0 0.8em; font-size:0.95em; line-height:1.7; color:#555; font-style:italic;">"이 훈련을 받으면서 제가 노력으로 개발해야 하는 부분에 대해서도 함께 살피는 등 생활의 전반적인 개선이 동반되었기 때문에 효과가 더 있었던 것 같습니다. 훈련 중에 궁금한 점이나 상담이 필요할 때는 소장님께서 언제든지 기꺼이 함께 대화해주셨던 것도 편안하게 훈련하고 개선하는 데에 도움이 많이 되었습니다."</p>
+  <p style="margin:0; font-size:0.82em; color:#999;">내원객 동의 후 게재한 실제 후기입니다. 개인 특성에 따라 훈련 방향과 변화는 다를 수 있습니다.</p>
+</div>
+{{< /rawhtml >}}
+
+---
+
 {{< rawhtml >}}<p style="font-size:11px;color:#999;text-align:right;line-height:1.8;margin-top:2em;">ConnectedMind Brain PT Studio<br>서울 강남구 대치동 · 1:1 Private Brain PT</p>{{< /rawhtml >}}
 
 {{< rawhtml >}}<p style="font-size:11px;color:#999;text-align:right;line-height:1.6;margin-top:2em;">본 프로그램은 의료적 진단이나 치료를 대신하지 않습니다.</p>{{< /rawhtml >}}
