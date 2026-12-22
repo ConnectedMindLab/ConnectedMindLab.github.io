@@ -104,6 +104,40 @@ sections:
 
   - block: markdown
     content:
+      title: 처음 오시면 어떻게 진행되나요?
+      text: |
+        <div style="display:flex; flex-wrap:wrap; gap:0; align-items:stretch; margin:1.5em 0;">
+          <div style="flex:1; min-width:130px; background:#f7f4f0; border-radius:8px 0 0 8px; padding:1.4em 1em; text-align:center;">
+            <div style="font-size:1.6em; font-weight:700; color:#c8b89a; line-height:1; margin-bottom:0.5em;">01</div>
+            <div style="font-weight:600; font-size:0.95em; margin-bottom:0.4em;">상담 신청</div>
+            <div style="font-size:0.8em; color:#888; line-height:1.5;">전화 또는<br>카카오채널</div>
+          </div>
+          <div style="display:flex; align-items:center; padding:0 0.4em; color:#ccc; font-size:1.1em;">—</div>
+          <div style="flex:1; min-width:130px; background:#f7f4f0; padding:1.4em 1em; text-align:center;">
+            <div style="font-size:1.6em; font-weight:700; color:#c8b89a; line-height:1; margin-bottom:0.5em;">02</div>
+            <div style="font-weight:600; font-size:0.95em; margin-bottom:0.4em;">초기 평가</div>
+            <div style="font-size:0.8em; color:#888; line-height:1.5;">QEEG · CAT<br>면담 · 설문</div>
+          </div>
+          <div style="display:flex; align-items:center; padding:0 0.4em; color:#ccc; font-size:1.1em;">—</div>
+          <div style="flex:1; min-width:130px; background:#f7f4f0; padding:1.4em 1em; text-align:center;">
+            <div style="font-size:1.6em; font-weight:700; color:#c8b89a; line-height:1; margin-bottom:0.5em;">03</div>
+            <div style="font-weight:600; font-size:0.95em; margin-bottom:0.4em;">결과 상담</div>
+            <div style="font-size:0.8em; color:#888; line-height:1.5;">해석 · 훈련<br>계획 수립</div>
+          </div>
+          <div style="display:flex; align-items:center; padding:0 0.4em; color:#ccc; font-size:1.1em;">—</div>
+          <div style="flex:1; min-width:130px; background:#f7f4f0; border-radius:0 8px 8px 0; padding:1.4em 1em; text-align:center;">
+            <div style="font-size:1.6em; font-weight:700; color:#c8b89a; line-height:1; margin-bottom:0.5em;">04</div>
+            <div style="font-weight:600; font-size:0.95em; margin-bottom:0.4em;">Brain PT 시작</div>
+            <div style="font-size:0.8em; color:#888; line-height:1.5;">1:1 맞춤<br>90분 세션</div>
+          </div>
+        </div>
+
+        → [상담 신청하기](/ko/contact/)　→ [자주 묻는 질문](/ko/faq/)
+    design:
+      columns: '1'
+
+  - block: markdown
+    content:
       title: 평가 프로그램
       text: |
         ConnectedMind의 평가는 진단명을 붙이기 위한 검사가 아닙니다.

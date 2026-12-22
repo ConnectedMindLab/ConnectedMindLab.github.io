@@ -69,8 +69,6 @@ date: 2026-10-28
 
 ---
 
-## 주의사항
-
 심한 불안, 공황, 우울, 학교생활 기능의 전반적 저하가 동반되는 경우에는 정신건강 전문 평가와의 연계를 먼저 권합니다.
 
 {{< rawhtml >}}<p style="font-size:11px;color:#999;text-align:right;line-height:1.6;margin-top:1em;">본 프로그램은 의료적 진단이나 치료를 대신하지 않습니다.</p>{{< /rawhtml >}}
