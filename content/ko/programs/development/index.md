@@ -75,6 +75,19 @@ ConnectedMind의 강점은 집중력 프로그램과 정서 지원을 별개로 
 
 ---
 
+## 실제 훈련 사례
+
+{{< rawhtml >}}
+<div style="background:#f7f4f0; border-left:3px solid #8b7355; border-radius:6px; padding:1.2em 1.5em; margin:1.5em 0;">
+  <p style="margin:0 0 0.5em; font-size:0.85em; color:#8b7355; font-weight:600;">사례 · 아동 — 급성기 안정 후 인지·정서 훈련으로 약물을 줄여가는 경우</p>
+  <p style="margin:0 0 0.8em; font-size:0.95em; line-height:1.7;">해외 생활 중 적응 문제로 가족은 급히 귀국을 결정했습니다. 약물치료와 집중적인 심리치료로 급성기를 안정시킨 후, 뉴로피드백·바이오피드백·IM을 병행하며 약을 줄여가고 있습니다. 인지적 명료성이 되살아나고, 정서조절과 사회적 기술 모두에서 뚜렷한 개선이 나타나고 있습니다. 지금은 다시 학교로 돌아가 사람들과 어울리고, 하루하루 더 성장할 내일을 기다립니다.</p>
+  <p style="margin:0 0 0.8em; font-size:0.95em; line-height:1.7; color:#555; font-style:italic;">"아이만이 아니라 저희가 아이를 대하는 방식도 함께 달라졌습니다." (보호자)</p>
+  <p style="margin:0; font-size:0.82em; color:#999;">이정은 박사의 이전 훈련 사례를 보호자 동의 후 재구성했습니다. 개인 특성에 따라 훈련 방향과 변화는 다를 수 있습니다. &nbsp;→&nbsp;<a href="https://blog.naver.com/brainptstudio" target="_blank" style="color:#8b7355;">훈련 경과 자세히 보기</a></p>
+</div>
+{{< /rawhtml >}}
+
+---
+
 {{< rawhtml >}}<p style="font-size:11px;color:#999;text-align:right;line-height:1.8;margin-top:2em;">ConnectedMind Brain PT Studio<br>서울 강남구 대치동 · 1:1 Private Brain PT</p>{{< /rawhtml >}}
 
 {{< rawhtml >}}<p style="font-size:11px;color:#999;text-align:right;line-height:1.6;margin-top:2em;">본 프로그램은 의료적 진단이나 치료를 대신하지 않습니다.<br>임상적 위험도가 높은 증상(자해·자살 사고, 심한 우울·불안, 정신병적 증상 등)이 의심되면<br>정신건강의학과 등 의료기관 평가를 우선 권합니다.</p>{{< /rawhtml >}}

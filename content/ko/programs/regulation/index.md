@@ -71,6 +71,19 @@ ConnectedMind는 "버티는 사람을 더 버티게 만드는 것"보다 잘 회
 
 ---
 
+## 실제 훈련 사례
+
+{{< rawhtml >}}
+<div style="background:#f7f4f0; border-left:3px solid #8b7355; border-radius:6px; padding:1.2em 1.5em; margin:1.5em 0;">
+  <p style="margin:0 0 0.5em; font-size:0.85em; color:#8b7355; font-weight:600;">사례 · 40대 직장인 — 번아웃, 수면장애, 감정 과반응</p>
+  <p style="margin:0 0 0.8em; font-size:0.95em; line-height:1.7;">"말은 들리는데 이해가 안 된다"는 증상으로 시작했습니다. 10회 훈련 이후 수면 중 각성 감소, 감정이 올라오는 강도 자체가 감소, 대화 처리가 편해지는 변화를 경험하셨습니다. 훈련이 거듭되면서 밤에 깨지 않고 숙면하는 날이 생겼고, 카페인 민감도가 완화되어 마시지도 못하던 커피를 다시 마실 수 있게 되었고, 부인과 커피 한 잔을 마시며 이야기도 나눌 수 있게 되었다고 합니다. 가족에게 과도하게 반응하던 빈도가 줄어들면서 집 안 분위기도 달라졌고, 회의 중 대화 이해도 한결 편해졌습니다.</p>
+  <p style="margin:0 0 0.8em; font-size:0.95em; line-height:1.7; color:#555; font-style:italic;">"화를 참게 된 게 아니라, 화가 올라오는 강도 자체가 달라졌습니다."</p>
+  <p style="margin:0; font-size:0.82em; color:#999;">이정은 박사의 이전 훈련 사례를 본인 동의 후 재구성했습니다. 개인 특성에 따라 훈련 방향과 변화는 다를 수 있습니다. &nbsp;→&nbsp;<a href="https://blog.naver.com/brainptstudio" target="_blank" style="color:#8b7355;">훈련 경과 자세히 보기</a></p>
+</div>
+{{< /rawhtml >}}
+
+---
+
 {{< rawhtml >}}<p style="font-size:11px;color:#999;text-align:right;line-height:1.8;margin-top:2em;">ConnectedMind Brain PT Studio<br>서울 강남구 대치동 · 1:1 Private Brain PT</p>{{< /rawhtml >}}
 
 {{< rawhtml >}}<p style="font-size:11px;color:#999;text-align:right;line-height:1.6;margin-top:2em;">본 프로그램은 의료적 진단이나 치료를 대신하지 않습니다.</p>{{< /rawhtml >}}
