@@ -18,8 +18,8 @@ sections:
         label: 상담 신청하기
         url: /ko/contact/
       cta_alt:
-        label: 검사 바로 예약하기
-        url: https://booking.naver.com/
+        label: 자주 묻는 질문
+        url: /ko/faq/
     design:
       background:
         color: '#2A3D35'
