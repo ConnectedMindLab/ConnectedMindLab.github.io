@@ -39,7 +39,7 @@ sections:
         biofeedback and autonomic regulation take priority — neurofeedback and IM are added next session.<br>
         Every session is built around your condition.
 
-        90-min session · 2-hour private slot · No overlapping appointments
+        ~110-min session · 2-hour private slot · No overlapping appointments
     design:
       columns: '1'
 
@@ -119,7 +119,7 @@ sections:
           <div style="flex:1; min-width:130px; background:#f7f4f0; border-radius:0 8px 8px 0; padding:1.4em 1em; text-align:center;">
             <div style="font-size:1.6em; font-weight:700; color:#c8b89a; line-height:1; margin-bottom:0.5em;">04</div>
             <div style="font-weight:600; font-size:0.95em; margin-bottom:0.4em;">Brain PT Begins</div>
-            <div style="font-size:0.8em; color:#888; line-height:1.5;">1:1 tailored<br>90-min sessions</div>
+            <div style="font-size:0.8em; color:#888; line-height:1.5;">1:1 tailored<br>~110-min sessions</div>
           </div>
         </div>
 
@@ -137,9 +137,8 @@ sections:
         | Program | Includes |
         |---------|----------|
         | Initial Brain & Cognitive Assessment | QEEG · CAT · questionnaire · interview · integrated interpretation · results consultation · Brain PT plan |
-        | Advanced Brain & Cognitive Profiling | Initial + IQ assessment (WISC/WAIS) · executive function · behavioral-emotional scales · full profile |
 
-        **Private Brain PT** (90-min tailored sessions, 2-hour private booking)
+        **Private Brain PT** (~110-min tailored sessions, 2-hour private booking)
 
         Training structure and recommended session count are designed based on each individual's cognitive strengths, challenges, neurophysiological profile, and goals.
 

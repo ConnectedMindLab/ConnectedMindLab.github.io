@@ -1,6 +1,6 @@
 ---
 title: "대치동 QEEG·CAT 주의력검사·인지평가"
-description: "대치동 1:1 Private Brain PT Studio의 뇌·인지 평가 프로그램. QEEG·CAT·지능검사를 통합 해석하여 Brain PT 계획을 설계합니다. 서울대 인지과학 박사 직접 진행."
+description: "대치동 1:1 Private Brain PT Studio의 뇌·인지 평가 프로그램. QEEG·CAT를 통합 해석하여 Brain PT 계획을 설계합니다. 서울대 인지과학 박사 직접 진행."
 date: 2026-07-01
 ---
 
@@ -25,7 +25,7 @@ ConnectedMind의 평가는 이런 질문에 답합니다.
 - 공부량은 많은데 왜 쉽게 지치고 회복이 안 될까?
 - 지금보다 더 잘할 수 있을 것 같은데 무엇이 막고 있는가?
 
-QEEG + CAT + 인지검사 + 면담을 연결하여 이 질문들에 통합적으로 답합니다.
+QEEG + CAT + 면담을 연결하여 이 질문들에 통합적으로 답합니다.
 
 ---
 
@@ -38,8 +38,8 @@ Brain PT를 시작하기 위한 기본 평가입니다. 현재 뇌·주의·자�
 **구성**
 - QEEG 뇌파 측정 및 분석
 - CAT 종합주의력검사
-- 기초 인지·정서·생활 설문
 - 전문가 면담
+- 필요 시 인지·정서·생활 설문
 - 통합 결과 해석
 - 개인별 Brain PT 계획 수립
 - 별도 결과상담
@@ -50,33 +50,11 @@ Brain PT를 시작하기 위한 기본 평가입니다. 현재 뇌·주의·자�
 
 ---
 
-### Advanced Brain & Cognitive Profiling
-
-Initial Assessment에 지능검사(WISC/WAIS)와 실행기능 평가가 추가됩니다.
-
-"지적 능력은 충분한데 왜 실제 학습 수행에서 손실이 발생하는가?" — 지능·주의·실행기능·신경생리 데이터를 통합 해석하여 이 질문에 답합니다.
-
-**Initial Assessment 구성 전체 포함 +**
-- 지능검사 (K-WISC-V / K-WAIS)
-- 실행기능검사 (Stroop, Trail Making 등 필요 시)
-- 정서행동척도
-
-**진행 방식 — 연령에 따라 다름**
-- 중·고등학생 이상: 2회 방문 (검사+지능검사 3시간 / 결과상담 60분)
-- 초등학생: 3회 방문 (뇌파·주의력 검사 / 지능검사 별도 / 결과상담)
-
----
-
----
-
 ```
 ① Initial Assessment
    → 현재 상태 파악 · Brain PT 적합성 판단
 
-② 필요 시 Advanced Profiling
-   → 지능·인지구조까지 깊이 분석
-
-③ Brain PT 시작
+② Brain PT 시작
    → 평가 결과 기반 개인 맞춤 훈련 설계
 ```
 
@@ -85,10 +63,6 @@ Initial Assessment에 지능검사(WISC/WAIS)와 실행기능 평가가 추가�
 ---
 
 ## 자주 묻는 질문
-
-**처음부터 비싼 검사를 해야 하나요?**
-
-아닙니다. Initial Assessment로 시작해서 Brain PT가 필요한지부터 판단합니다. 지능검사나 더 깊은 인지 프로파일링이 필요한 경우에만 Advanced Profiling을 권장합니다.
 
 **검사 결과를 받고 끝인가요?**
 
@@ -100,7 +74,7 @@ Initial Assessment에 지능검사(WISC/WAIS)와 실행기능 평가가 추가�
 
 **성인도 평가를 받을 수 있나요?**
 
-네. 번아웃, 수면 문제, 집중력 저하, 만성 피로를 경험하는 성인에게도 Initial Assessment는 유효합니다. 지능검사는 성인의 경우 K-WAIS를 사용합니다.
+네. 번아웃, 수면 문제, 집중력 저하, 만성 피로를 경험하는 성인에게도 Initial Assessment는 유효합니다.
 
 **평가만 받고 Brain PT는 안 해도 되나요?**
 

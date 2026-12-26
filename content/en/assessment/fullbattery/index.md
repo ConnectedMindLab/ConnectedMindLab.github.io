@@ -1,60 +1,83 @@
 ---
-title: "ConnectedMind Cognitive Profiling"
-description: "A comprehensive analysis of your cognitive profile — brain function, attention, emotion, and personality — to design a personalized training plan. For children through adults."
+title: "Initial Brain & Cognitive Assessment"
+description: "ConnectedMind's brain and cognitive assessment: QEEG and CAT integrated to design a personalized Brain PT plan. Directed by a Seoul National University cognitive science PhD."
 date: 2026-07-01
 ---
 
-## What is ConnectedMind Cognitive Profiling?
+## What is ConnectedMind's Assessment?
 
-ConnectedMind Cognitive Profiling is not simply a test to determine whether there is a "problem" or not.
-It is a process of comprehensively understanding a person's cognitive strengths and vulnerabilities, emotional state, and neurophysiological patterns to design an optimized training plan for the individual.
+ConnectedMind's assessment is not a test to assign a diagnostic label.
 
-From developmental challenges in children and adolescents to burnout, sleep problems, social anxiety, and reduced focus in adults — regardless of age, we help you deeply understand who you are today and explore the path forward together.
-
----
-
-## Assessment Areas
-
-### Cognitive & Executive Function
-- Intelligence Test (K-WISC-V / K-WAIS): memory, problem-solving, processing speed
-- CAT Comprehensive Attention Test: selective, sustained, and divided attention; inhibitory control
-- Stroop Test, Trail Making Test: executive function, cognitive flexibility
-
-### Neurophysiological Evaluation
-- QEEG Brain Function Assessment: brainwave pattern analysis, target frequency setting for training
-
-### Emotion & Personality
-- MMPI-2 (adults) / MMPI-A (adolescents): personality and mental health assessment
-- Temperament and Character Inventory (TCI): dispositional characteristics
-- Anxiety & Depression Scales: emotional dysregulation assessment
-
-### Children & Adolescents — Additional Areas
-- Child Behavior Checklist (CBCL, K-BASC)
-- Learning style assessment, reading assessment
-- Parent interview and school adjustment evaluation
+It is a process of understanding how your current cognitive, attentional, and neurophysiological profile connects to real-life function and performance. Assessment results feed directly into Brain PT goals and training design.
 
 ---
 
-## Assessment Process
+## Questions the Assessment Answers
 
-- **Duration**: 2–3 hours (may be split into 2 sessions if needed)
-- **Target**: Children aged 5 and above through adults
-- **Method**: 1:1 individual assessment with a specialist, questionnaires, interview
-- **Report**: Comprehensive interpretive report and feedback consultation within 1–2 weeks after completion
+- Capable, but why does performance break down under pressure?
+- Good at home, but why does focus collapse during tests or evaluations?
+- Is it attention, or is anxiety/over-arousal the real obstacle?
+- Has everything been tried, but the core issues remain?
+- What is actually limiting performance right now?
+
+QEEG + CAT + interview, integrated to answer these questions.
 
 ---
 
-## Recommended For
+## Assessment: Initial Brain & Cognitive Assessment
 
-**Children & Adolescents**
-- When attention problems, impulse control issues, or academic underperformance are a concern
-- When emotional difficulties such as anxiety, depression, or anger are recurring
-- When you want an objective assessment of developmental strengths and potential
-- When school life or peer relationships are difficult
+The foundational evaluation before starting Brain PT. Identifies current brain, attention, and self-regulation state to determine whether Brain PT is the right fit.
 
-**Adults**
-- When chronic fatigue or burnout is affecting daily performance
-- When sleep problems or arousal regulation difficulties persist
-- When social anxiety, emotional dysregulation, or relationship exhaustion is ongoing
-- When reduced focus or memory decline is a concern
-- When you want an objective understanding of your cognitive and emotional profile
+**Included**
+- QEEG brain function assessment
+- CAT Comprehensive Attention Test
+- Expert interview
+- Questionnaire as needed
+- Integrated interpretation
+- Personalized Brain PT plan
+- Separate results consultation
+
+**Two visits**
+- Visit 1 (~90 min): QEEG · CAT · questionnaire
+- Visit 2 (60–90 min): Results consultation · interview · Brain PT plan
+
+---
+
+```
+① Initial Assessment
+   → Understand current state · determine Brain PT fit
+
+② Brain PT Begins
+   → Personalized training plan based on assessment results
+```
+
+If Brain PT is not the right fit after assessment, we will tell you clearly.
+
+---
+
+## FAQ
+
+**Is the assessment just a report?**
+
+No. ConnectedMind's assessment is not about handing over a report. It connects assessment → interpretation → training design. The results consultation includes building the Brain PT plan together.
+
+**Do I need an ADHD diagnosis first?**
+
+No. We assess and design training based on your current brain, cognitive, and autonomic nervous system state — not on diagnostic labels.
+
+**Can adults do this assessment?**
+
+Yes. The Initial Assessment is relevant for adults experiencing burnout, sleep problems, reduced focus, or chronic fatigue.
+
+**Can I do the assessment without starting Brain PT?**
+
+Yes. Some clients use assessment results at other facilities or with other practitioners.
+
+---
+
+## Booking & Enquiries
+
+Assessment bookings are available by phone or KakaoTalk channel.
+Completing the online pre-visit questionnaire before your first visit helps the assessment run more efficiently.
+
+<p style="font-size:11px;color:#999;text-align:right;line-height:1.8;margin-top:2em;">ConnectedMind Brain PT Studio<br>Daechi-dong, Gangnam · 1:1 Private Brain PT</p>

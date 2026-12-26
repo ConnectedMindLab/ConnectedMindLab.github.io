@@ -39,7 +39,7 @@ sections:
         바이오피드백과 자율신경 조절 비중을 높이고, 다음 세션에서 뉴로피드백과 IM을 더합니다.<br>
         최적의 컨디션을 위해 그날의 상태를 바탕으로 훈련을 설계합니다.
 
-        90분 세션 · 2시간 프라이빗 슬롯 · 동시 예약 없음
+        1시간 50분 세션 · 2시간 프라이빗 슬롯 · 동시 예약 없음
     design:
       columns: '1'
 
@@ -128,7 +128,7 @@ sections:
           <div style="flex:1; min-width:130px; background:#f7f4f0; border-radius:0 8px 8px 0; padding:1.4em 1em; text-align:center;">
             <div style="font-size:1.6em; font-weight:700; color:#c8b89a; line-height:1; margin-bottom:0.5em;">04</div>
             <div style="font-weight:600; font-size:0.95em; margin-bottom:0.4em;">Brain PT 시작</div>
-            <div style="font-size:0.8em; color:#888; line-height:1.5;">1:1 맞춤<br>90분 세션</div>
+            <div style="font-size:0.8em; color:#888; line-height:1.5;">1:1 맞춤<br>1시간 50분 세션</div>
           </div>
         </div>
 
@@ -148,9 +148,8 @@ sections:
         | 프로그램 | 구성 |
         |---------|------|
         | Initial Brain & Cognitive Assessment | QEEG · CAT · 핵심 설문 · 면담 · 통합 해석 · 결과상담 · Brain PT 계획 |
-        | Advanced Brain & Cognitive Profiling | Initial + 지능검사(WISC/WAIS) · 실행기능검사 · 정서행동척도 · 통합 프로파일링 |
 
-        **Private Brain PT** (90분 맞춤형 세션, 2시간 프라이빗 예약)
+        **Private Brain PT** (1시간 50분 맞춤형 세션, 2시간 프라이빗 예약)
 
         훈련의 구성과 권장 횟수는 개인의 인지적 강점과 어려움, 신경생리적 특성, 훈련 목표를 종합적으로 고려하여 설계합니다.
 

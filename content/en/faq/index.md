@@ -70,22 +70,7 @@ or any other specific medical condition.
 
 **Q. What are the fees?**
 
-**Assessment**
-
-| Program | Included | Fee |
-|---|---|---|
-| Initial Brain & Cognitive Assessment | QEEG · CAT · key questionnaires · interview · integrated report · results consultation · Brain PT plan | 350,000 KRW |
-| Advanced Brain & Cognitive Profiling | Initial + IQ test (WISC/WAIS) · executive function · behavioral and emotional scales · integrated profiling | 550,000 KRW |
-
-**Private Brain PT** (90-min personalized session · 2-hr private booking)
-
-| Option | Per session |
-|---|---|
-| Single Session | 250,000 KRW |
-| 20 Sessions | 220,000 KRW |
-| 40 Sessions | 200,000 KRW |
-| Consultation · Parent Coaching (separate 1-hr session) | 80,000 KRW |
-| Package + Consultation Add-on (1 hr extra) | +40,000 KRW |
+Fees for assessment and training are provided individually after the initial consultation.
 
 Training structure and recommended session count are designed based on each individual's cognitive strengths and difficulties, neurophysiological profile, and training goals.
 
