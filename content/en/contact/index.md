@@ -38,4 +38,29 @@ connectedmind@naver.com
 </div>
 {{< /rawhtml >}}
 
-6F, Jeonghyeon Building, 3 Samseong-ro 72-gil, Gangnam-gu, Seoul
+**6F, Jeongheon Building, 3 Samseong-ro 72-gil, Gangnam-gu, Seoul (Daechi-dong 961-15)**
+
+{{< rawhtml >}}
+<div style="margin: 24px 0 8px; display: grid; grid-template-columns: 1fr 1fr; gap: 16px;">
+  <div style="background:#f7f4f0; border-radius:8px; padding:18px 20px;">
+    <div style="font-size:0.8em; color:#aaa; margin-bottom:6px; letter-spacing:0.05em; text-transform:uppercase;">Floor Access</div>
+    <div style="font-size:0.95em; line-height:1.7; color:#333;">
+      The elevator runs to the <strong>5th floor</strong> only.<br>
+      From the 5th floor, please walk up one flight of stairs to reach us on the 6th floor.
+    </div>
+  </div>
+  <div style="background:#f7f4f0; border-radius:8px; padding:18px 20px;">
+    <div style="font-size:0.8em; color:#aaa; margin-bottom:6px; letter-spacing:0.05em; text-transform:uppercase;">Parking</div>
+    <div style="font-size:0.95em; line-height:1.7; color:#333;">
+      A <strong>reserved parking space</strong> is available in front of the building.<br>
+      Please refer to the access guide below.
+    </div>
+  </div>
+</div>
+
+<div style="margin: 16px 0;">
+  <img src="/images/brainpt-access-daechi.png"
+       alt="Brain PT Studio Daechi — Access & Parking Guide"
+       style="width:100%; border-radius:8px; border:1px solid #eee;" />
+</div>
+{{< /rawhtml >}}
